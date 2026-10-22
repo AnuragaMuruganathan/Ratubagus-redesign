@@ -1,0 +1,64 @@
+[
+  {
+    "wpSlug": "our-shaking-practice",
+    "route": "shaking-practice",
+    "title": "Our Practice",
+    "intro": [],
+    "count": 5
+  },
+  {
+    "wpSlug": "the-ashram",
+    "route": "the-ashram",
+    "title": "The Ashram",
+    "intro": [
+      "Here you find all information about the Ratu Bagus ashram in Bali."
+    ],
+    "count": 4
+  },
+  {
+    "wpSlug": "shaking-near-you",
+    "route": "shaking-near-you",
+    "title": "Near you",
+    "intro": [
+      "There is a network of people and groups that practise the Bio Energy Meditation of Ratu Bagus worldwide. There is always a warm welcome for anyone who would like to attend any of the group sessions, or would like to get in contact for more information. In most countries there is a contact person who can help you with your questions. You find an <a href=\"/shaking-near-you/your-local-contact-and-groups\">overview of all the local groups here</a>.",
+      "It’s always advisable to contact the person listed before attending a group, particularly for the first time, as times and dates are sometimes subject to change without prior notice.",
+      "For experienced shakers, it is also possible to join the Zoom shakes (Australian and European time zone).",
+      "For retreats, practice days and events in addition to the normal group meetings, go to: <a href=\"/retreats\">Retreats</a>"
+    ],
+    "count": 11
+  },
+  {
+    "wpSlug": "shake-days",
+    "route": "shake-days",
+    "title": "Shake Days",
+    "intro": [],
+    "count": 8
+  },
+  {
+    "wpSlug": "retreats",
+    "route": "retreats",
+    "title": "Retreats and Agenda",
+    "intro": [
+      "Here is a selection of retreats planned for the coming months.",
+      "For an overview of all retreats and shaking events worldwide, visit: <a href=\"/retreats/international-shaking-agenda\">International Shaking Agenda</a>",
+      "The following events are organized by Ratu’s students in the West. Ratu often emphasizes the need to shake in a strong group, so that we can build up the energy and support each other. Even though Ratu is not present physically at these events, together we can connect with the Energy and create a strong loving energy field."
+    ],
+    "count": 11
+  },
+  {
+    "wpSlug": "ratu-bagus-and-his-work",
+    "route": "ratu-bagus",
+    "title": "About Ratu and his work",
+    "intro": [],
+    "count": 3
+  },
+  {
+    "wpSlug": "news-and-blog",
+    "route": "news",
+    "title": "News from the ashram and shakers community",
+    "intro": [
+      "<strong>These pages are only available in English language</strong>"
+    ],
+    "count": 7
+  }
+]

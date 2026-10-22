@@ -1,0 +1,27 @@
+{
+  "slug": "shaking-near-you-page",
+  "title": "Near you",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Near you"
+    },
+    {
+      "type": "text",
+      "html": "There is a network of people and groups that practise the Bio Energy Meditation of Ratu Bagus worldwide. There is always a warm welcome for anyone who would like to attend any of the group sessions, or would like to get in contact for more information. In most countries there is a contact person who can help you with your questions. You find an <a href=\"/shaking-near-you/your-local-contact-and-groups\">overview of all the local groups here</a>."
+    },
+    {
+      "type": "text",
+      "html": "It’s always advisable to contact the person listed before attending a group, particularly for the first time, as times and dates are sometimes subject to change without prior notice."
+    },
+    {
+      "type": "text",
+      "html": "For experienced shakers, it is also possible to join the Zoom shakes (Australian and European time zone)."
+    },
+    {
+      "type": "text",
+      "html": "For retreats, practice days and events in addition to the normal group meetings, go to: <a href=\"/retreats\">Retreats</a>"
+    }
+  ]
+}

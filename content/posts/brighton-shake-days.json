@@ -1,0 +1,100 @@
+{
+  "slug": "brighton-shake-days",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Brighton Shake Days",
+  "subtitle": "UK",
+  "date": "2025-07-07T13:39:26",
+  "excerpt": "Dates in 2026 Contact Phone Email Contribution Location Saturday 27 June Abi +44 7748 058963 Abiknight021@gmail.com £20 HOVE METHODIST CHURCH, Portland Road, Hove, BN3 5BN…",
+  "image": "/media/2025/07/Brighton-and-Hove.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Dates in 2026",
+          "Saturday 27 June"
+        ],
+        [
+          "Contact",
+          "Abi"
+        ],
+        [
+          "Phone",
+          "+44 7748 058963"
+        ],
+        [
+          "Email",
+          "<a href=\"mailto:Abiknight021@gmail.com\">Abiknight021@gmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "£20"
+        ],
+        [
+          "Location",
+          "HOVE METHODIST CHURCH, Portland Road, Hove, BN3 5BN"
+        ]
+      ]
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/07/Methodist-Church.jpg",
+      "alt": "Methodist Church",
+      "width": 300,
+      "height": 399
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Program"
+    },
+    {
+      "type": "text",
+      "html": "<strong>2 shakes.</strong>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Start:</strong> 11.00<br><strong>End:</strong> 17.00"
+    },
+    {
+      "type": "text",
+      "html": "<em>with light shared lunch</em>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Extra’s"
+    },
+    {
+      "type": "text",
+      "html": "Tea and cake 🎂 after at Abi &amp; Dave’s Flat<br>Kings Cliff, Flat 2, 4 Third Avenue, Hove BN3 2PD."
+    },
+    {
+      "type": "text",
+      "html": "And if it’s sunny, there are opportunities to go for a swim in the sea, across the road."
+    },
+    {
+      "type": "text",
+      "html": "Hove, a part of Brighton and Hove, is on the sunny South Coast of the UK, an alternative, creative, fascinating city, known for the diversity of its inhabitants and the Regency Architecture with the back drop of the seaside."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "HOVE METHODIST CHURCH<br>Portland Road, Hove, BN3 5BN"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Parking</strong><br>Norton Road Car Park:<br>Norton Road,<br>Hove, BN3 3BE (13min walk to venue)"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Nearest station</strong><br>Hove"
+    }
+  ]
+}

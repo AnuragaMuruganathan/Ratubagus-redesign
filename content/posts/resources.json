@@ -1,0 +1,129 @@
+{
+  "slug": "resources",
+  "category": "shaking-practice",
+  "featured": false,
+  "title": "Resources",
+  "subtitle": "",
+  "date": "2025-07-11T07:38:54",
+  "excerpt": "Find videos, publications and other information about the shaking practice and Ratu Bagus.",
+  "image": "/media/2025/06/Resources.jpg",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "/media/2025/06/Shaking-the-Foundations.jpg",
+      "alt": "Shaking the Foundations",
+      "width": 250,
+      "height": 240
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Shaking the Foundations"
+    },
+    {
+      "type": "text",
+      "html": "Richly illustrated with photos, this book gives an overview of Ratu’s life and work, the ashram in Bali, the Balinese families with children living there and the shaking practice. It also contains sharings by Ratu’s students, describing how the practice influences their daily life."
+    },
+    {
+      "type": "text",
+      "html": "Language: English"
+    },
+    {
+      "type": "text",
+      "html": "This book is available at the Ratu Bagus ashram and in many shaking groups in the West."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ratu Bagus Book"
+    },
+    {
+      "type": "text",
+      "html": "This book is meant as an introduction to Ratu Bagus, his shaking practice, his ashram and social programs. The core of the book concerns testimonies written by twenty-five different authors from many countries, each in their own words and style, each with their own insight and sensitivity."
+    },
+    {
+      "type": "text",
+      "html": "As a canvas to describe their Ratu experience, they were invited to answer the following questions: How did your and Ratu’s paths cross, how did the practice change your health and/or life, what does it mean to you on a day to day basis, in your personal and/or professional life."
+    },
+    {
+      "type": "text",
+      "html": "You can download a copy of the book <a href=\"/media/2025/06/Ratu_Bagus_Book_red.pdf\">here</a>."
+    },
+    {
+      "type": "text",
+      "html": "Language: English"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The Work of Ratu Bagus Shaktipat for the Sisya"
+    },
+    {
+      "type": "text",
+      "html": "Article by I Wayan Sujana on the transfer of energy published in International Journal of Academic Multidisciplinary Research<br>ISSN: 2643-9670 Vol. 5 Issue 2, February – 2021, Pages: 44-49"
+    },
+    {
+      "type": "text",
+      "html": "You can download a copy of the article <a href=\"/media/2025/06/210206wayaninijamr210206.pdf\">here</a>."
+    },
+    {
+      "type": "text",
+      "html": "Language: English"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Shaking to Ecstasy"
+    },
+    {
+      "type": "text",
+      "html": "The shaking yoga of the Balinese spiritual teacher Ratu Bagus demonstrated and explained by Ratu Bagus in his ashram on Bali, March 2012."
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "id": "uVshFaX_NnI"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Playing with the Planets DVD"
+    },
+    {
+      "type": "text",
+      "html": "At the ashram, the phenomenon of energy orbs has become visible.These beautiful representations of planetary energy are becoming manifest in response to the ever-growing level of consciousness present at this time."
+    },
+    {
+      "type": "text",
+      "html": "In this DVD, Ratu talks about the significance of these energies, with many photographic examples. The photos taken at the ashram and around Ratu were shot by different people, on different cameras at different times. They capture the essence of these energies at play."
+    },
+    {
+      "type": "text",
+      "html": "For a copy of the DVD, contact <a href=\"mailto:website@ratubagus.com\">website@ratubagus.com</a>"
+    },
+    {
+      "type": "text",
+      "html": "The entire DVD can be viewed in two parts below:"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Part 1"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "id": "qCkwHZ-YScc"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Part 2"
+    },
+    {
+      "type": "video",
+      "provider": "youtube",
+      "id": "VofLTO9kPTk"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "retreat-in-cadzand-2",
+  "category": "retreats",
+  "featured": false,
+  "title": "Retreat in Cadzand",
+  "subtitle": "6-9 May 2027",
+  "date": "2025-05-06T09:46:48",
+  "excerpt": "Get ready for the summer and join this lovely event",
+  "image": "/media/2024/05/Taman-Cadzand.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Start",
+          "Thursday 6th of May. Arrival after 14.00<br> First shake 16.00"
+        ],
+        [
+          "End",
+          "Sunday 9th of May after lunch"
+        ],
+        [
+          "Contact",
+          "<a href=\"mailto:belgium@ratubagus.com\">belgium@ratubagus.com</a>"
+        ],
+        [
+          "Phone",
+          "+32 495 27 98 70"
+        ],
+        [
+          "Contribution",
+          "€295"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Schedule Shakes:"
+    },
+    {
+      "type": "text",
+      "html": "06u00-08u00 morning shake"
+    },
+    {
+      "type": "text",
+      "html": "10u30-12u30 afternoon shake"
+    },
+    {
+      "type": "text",
+      "html": "16u00-18u00 evening shake"
+    },
+    {
+      "type": "text",
+      "html": "20u30-21u30 evening meditation and sharing"
+    },
+    {
+      "type": "text",
+      "html": "In between the shakes there is the possibility for walking or going to the sea."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The Venue"
+    },
+    {
+      "type": "text",
+      "html": "Cadzand is located just over the border Belgium/Netherlands. The polders and the sea are in walking distance from the venue."
+    },
+    {
+      "type": "text",
+      "html": "Our accommodation, Cadzandië, is surrounded by a 3ha garden and lots of nature reserve. It is a place where you can walk endlessly and enjoy the peaceful atmosphere. For sure you will find the perfect spot where you can quietly meditate. It is a place where already much energy work has been done."
+    },
+    {
+      "type": "text",
+      "html": "The hall where we shake is separate from the other buildings. The taman is in a big hall with a wooden floor. From the taman you can look over the nature reserve and you will be able to see birds in their flight. Near the taman is a sitting area where coffee and tea are available throughout the day."
+    },
+    {
+      "type": "image",
+      "src": "/media/2024/05/Taman-Cadzand.jpg",
+      "alt": "Taman and coffee corner",
+      "width": 761,
+      "height": 311
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Rooms"
+    },
+    {
+      "type": "text",
+      "html": "All rooms are for 2 persons. Toilet and showers are separate from the rooms."
+    },
+    {
+      "type": "text",
+      "html": "There is a limited number of single rooms available. Please inquire about the price and availability first."
+    },
+    {
+      "type": "text",
+      "html": "Bed sheets are supplied as well as pillows, blankets and pillow cases.<br>There are no towels provided! Please bring your own."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Meals"
+    },
+    {
+      "type": "text",
+      "html": "The meals are exclusively vegetarian. After each shake a meal is provided.<br>All day tea, water, fruit and cookies are available.<br>Special diets are possible on request (Please let us know in time !)"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bookings"
+    },
+    {
+      "type": "text",
+      "html": "To participate pay <strong>€</strong><b>295</b> to ING Belgium on:"
+    },
+    {
+      "type": "text",
+      "html": "IBAN: <strong>BE22 7390 2052 0147<br></strong>BIC (Swift code): <strong>KREDBEBB<br></strong>Account holders: Ratu <strong>Bagus Belgium vzw</strong>.<br>statement:<strong> Cadzand retreat 2027 and your name</strong>."
+    },
+    {
+      "type": "text",
+      "html": "Please also send a confirmation email to <a href=\"mailto:belgium@ratubagus.com\">belgium@ratubagus.com</a>"
+    },
+    {
+      "type": "text",
+      "html": "Payment must be made 10 days before the start of the retreat."
+    },
+    {
+      "type": "text",
+      "html": "Please note: People who book but don’t come to the retreat without warning us in advance of their absence will have to pay for the cost."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transport"
+    },
+    {
+      "type": "text",
+      "html": "Address Cadzandië:"
+    },
+    {
+      "type": "text",
+      "html": "Vierhonderdpolderdijk 10<br>4506 HL CADZAND<br>Netherlands"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Public transport</strong>"
+    },
+    {
+      "type": "text",
+      "html": "There is no direct public transport to Cadzand!<br>Travel to bus stop <strong>Bredestraat</strong> in <strong>Oostburg</strong>. This is located approximately 6 km from our Cadzandië accommodation.<br>You can be picked up from the bus stop in Oostburg. There are also buses from Knokke in Belgium to Oostburg."
+    },
+    {
+      "type": "text",
+      "html": "Plan your transport using <a href=\"http://www.9292.nl/en\">www.9292.nl/en</a><br>For train travel (to Knokke) in Belgium, check <a href=\"http://www.belgiantrain.be/en\">www.belgiantrain.be/en</a>. There is a bus from Knokke to Oostburg."
+    },
+    {
+      "type": "text",
+      "html": "Is it difficult for you to reach the location where the retreat is taking place? We will try to find a carpool or other solution for you.<br>For more information, send an email to <a href=\"mailto:belgium@ratubagus.com\">belgium@ratubagus.com</a>."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Practical things:"
+    },
+    {
+      "type": "text",
+      "html": "-don’t forget to bring your own towels! Towels are not provided!"
+    },
+    {
+      "type": "text",
+      "html": "-don’t forget to bring boots or hiking shoes for the walks in between the shakes. It is a good idea to bring an umbrella."
+    },
+    {
+      "type": "text",
+      "html": "-for the meditations: bring your meditation cushion or blanket to sit on."
+    },
+    {
+      "type": "text",
+      "html": "–Swimming gear and beach gear, in case you want to go to the sea between the shakes."
+    }
+  ]
+}

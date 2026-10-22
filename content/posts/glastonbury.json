@@ -1,0 +1,72 @@
+{
+  "slug": "glastonbury",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Glastonbury",
+  "subtitle": "UK",
+  "date": "2025-06-30T13:50:21",
+  "excerpt": "St Edmunds Community Centre",
+  "image": "/media/2025/06/Glastonbury-1.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Dates in 2026",
+          "<b>Sunday</b><br>25 January<br>22 February<br>29 March<br> 26 April<br>24 May<br>28 June<br>19 July<br>30 August<br>27 September<br>25 October<br>22 November<br>13 December"
+        ],
+        [
+          "Contact",
+          "Paul or Samantha"
+        ],
+        [
+          "Phone",
+          "Paul +44 7956 089406"
+        ],
+        [
+          "Email",
+          "Paul <a href=\"mailto:artoscoot@hotmail.com\">artoscoot@hotmail.com</a> or Samantha <a href=\"mailto:sam_lapidge@hotmail.com\">sam_lapidge@hotmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "£20"
+        ],
+        [
+          "Location",
+          "St Edmunds Community Centre, Chinnock Road, Glastonbury BA5 8EW"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Program"
+    },
+    {
+      "type": "text",
+      "html": "2 shakes."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Start first shake:</strong> 10.00<br><strong>Start second shake:</strong> 14.00"
+    },
+    {
+      "type": "text",
+      "html": "<em>Tea and biscuits provided.</em><br><em>Bring shared lunch.</em><br><em>There are heating facilities for food.</em>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "St Edmunds Community Centre,<br>Chinnock Road, Glastonbury BA5 8EW"
+    },
+    {
+      "type": "text",
+      "html": "The Tor is in view of the hall.<br>The energy is very strong."
+    }
+  ]
+}

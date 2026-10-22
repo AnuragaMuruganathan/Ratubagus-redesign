@@ -1,0 +1,60 @@
+{
+  "slug": "avebury-shake-days",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Avebury shake days",
+  "subtitle": "",
+  "date": "2025-06-30T13:46:49",
+  "excerpt": "Avebury Social Centre",
+  "image": "/media/2025/06/Avebury.jpg",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<strong>Dates</strong> for 2022:"
+    },
+    {
+      "type": "text",
+      "html": "Sunday June 12"
+    },
+    {
+      "type": "text",
+      "html": "2 shakes."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Start:</strong> 11.00<br>End:"
+    },
+    {
+      "type": "text",
+      "html": "<em>Bring shared lunch</em>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Contact:</strong> Nicky, Richie or Suzanne"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Phone:</strong>"
+    },
+    {
+      "type": "text",
+      "html": "Nicky 07866771507,<br>Richie 07773130631<br>Suzanne 079705421721"
+    },
+    {
+      "type": "text",
+      "html": "Email: –"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Contribution:</strong> £20"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Location:</strong>"
+    },
+    {
+      "type": "text",
+      "html": "Avebury Social Centre<br>Avebury, Wiltshire, SN8 1RF"
+    }
+  ]
+}

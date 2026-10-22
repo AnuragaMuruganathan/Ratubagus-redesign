@@ -1,0 +1,213 @@
+{
+  "slug": "ashram-accommodation",
+  "category": "the-ashram",
+  "featured": false,
+  "title": "Ashram accommodation",
+  "subtitle": "",
+  "date": "2025-06-27T12:47:35",
+  "excerpt": "Poolside bungalows or spacious rooms in the North Villa, single or double rooms, dormitory style rooms, all surrounded by lush nature. Facilities include a swimming pool, a…",
+  "image": "/media/2025/06/ccommodation.jpg",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Accommodation and prices"
+    },
+    {
+      "type": "text",
+      "html": "Our daily prices are inclusive of full board, accommodation and all training sessions. There is a choice of accommodation; single, double and shared (3-4 beds per room). The rooms are well equipped and have en suite bathrooms. Children are welcome. They have a great time playing with the ashram kids."
+    },
+    {
+      "type": "text",
+      "html": "There is no charge for children up to the age of six. Children aged seven to twelve pay half price."
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/06/Children.jpg",
+      "alt": "Children",
+      "width": 461,
+      "height": 346
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "The prices are per person and per day:"
+    },
+    {
+      "type": "table",
+      "head": true,
+      "rows": [
+        [
+          "",
+          "£GBP",
+          "€Eur",
+          "US$",
+          "AUD$"
+        ],
+        [
+          "Shared rooms (3 to 4 beds)<br>En suite bathrooms with cold water showers",
+          "40",
+          "46",
+          "50",
+          "70"
+        ],
+        [
+          "Twin or double (old building)<br>En suite bathrooms with hot water showers",
+          "50",
+          "59",
+          "64",
+          "90"
+        ],
+        [
+          "Single (old building)<br>En suite bathrooms with hot water showers",
+          "59",
+          "69",
+          "75",
+          "105"
+        ],
+        [
+          "North Villa<br>Double occupancy (suitable for couples only)",
+          "64",
+          "75",
+          "82",
+          "115"
+        ],
+        [
+          "North Villa, single occupancy",
+          "73",
+          "85",
+          "93",
+          "130"
+        ],
+        [
+          "Poolside bungalows, double occupancy",
+          "76",
+          "88",
+          "96",
+          "135"
+        ],
+        [
+          "Poolside bungalows, single occupancy",
+          "84",
+          "98",
+          "107",
+          "150"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "html": "Prices may change according to fluctuations in the exchange rate."
+    },
+    {
+      "type": "text",
+      "html": "For booking see:"
+    },
+    {
+      "type": "button",
+      "href": "/the-ashram/ashram-how-to-visit",
+      "label": "How to visit the Ashram"
+    },
+    {
+      "type": "text",
+      "html": "For contact details:"
+    },
+    {
+      "type": "button",
+      "href": "/the-ashram/ashram-contact-details",
+      "label": "Contact Information"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "id": "154836410"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Facilities at the ashram"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "a lovely infinity swimming pool",
+        "deep tissue massages",
+        "there is an Ashram shop selling sarongs, T-shirts, incense, snacks, jewellery, some cosmetics, wood carvings etc.",
+        "occasionally there are trips to local beaches, hot springs and arts and crafts markets",
+        "internet access",
+        "laundry facilities"
+      ]
+    },
+    {
+      "type": "text",
+      "html": "Mostly all mobile phones work at the ashram, although it depends on the choice of network how good the reception is."
+    },
+    {
+      "type": "text",
+      "html": "The ashram is located in a remote spot. There’s a local supermarket a few miles away, but westernised products can only be obtained in the bigger supermarkets located in the tourist areas, the nearest of which is around 1 1/2 hours away."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Useful items to bring"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "for the shaking sessions you need plenty of T-shirts and sarongs",
+        "flip flops/sandals or similar; a sports bra can be useful for women",
+        "the ashram is located about 550m above sea level, so tends to be a little cooler than the reliably hot and humid beach areas. A couple of warm jumpers for the evening can be useful, as well as a rain jacket or umbrella if you visit during the rainy season – November to March",
+        "a torch",
+        "a two-pin continental type plug adaptor if necessary"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Food at the ashram"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/11/Food-in-restaurant.jpg",
+      "alt": "Food in restaurant",
+      "width": 1600,
+      "height": 676
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/06/Food.jpg",
+      "alt": "Food",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "type": "text",
+      "html": "Food at the ashram is something people enjoy very much – it is wholesome and delicious, prepared with positive loving energy. Much laughter and happiness emanates from the kitchen!"
+    },
+    {
+      "type": "text",
+      "html": "There are 3 meals a day taken after each shaking session with enough to satisfy the most hungry amongst us – plenty of fresh fruit and vegetables with both vegetarian and non-vegetarian options. Meals are included in the daily room rate."
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/06/Food-2.jpg",
+      "alt": "Food 2",
+      "width": 600,
+      "height": 402
+    },
+    {
+      "type": "text",
+      "html": "For those concerned about allergies, the broad range of food on offer caters for any needs. People feel really good on the diet at the ashram."
+    },
+    {
+      "type": "text",
+      "html": "The restaurant is beautifully situated with a view of the treetops and Mount Agung. Meal times are also a great opportunity to relax and share with others and meet people from the many countries that come here. But if you want to be alone this is respected too."
+    },
+    {
+      "type": "text",
+      "html": "Sometimes people choose to fast and find the energy supports this in surprising ways."
+    }
+  ]
+}

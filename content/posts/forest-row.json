@@ -1,0 +1,73 @@
+{
+  "slug": "forest-row",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Forest Row shake days",
+  "subtitle": "UK",
+  "date": "2026-02-09T20:48:01",
+  "excerpt": "First shake 11.00 am (Doors open 10.15 am)Second shake 2.00 pm.",
+  "image": "/media/2026/02/Venue-Forrest-Row.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Dates in 2026",
+          "3 May,<br>28 November"
+        ],
+        [
+          "Contact",
+          "May: Ali B or Becks <br> November: Darren"
+        ],
+        [
+          "Phone",
+          "May: Becks 44 7904616055 or Ali B 44 7889491944 <br> November: Darren +44 7563 888092"
+        ],
+        [
+          "Email",
+          "November: <a href=\"mailto:tdit138@gmail.com\">tdit138@gmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "£20"
+        ],
+        [
+          "Location",
+          "The VENUe on The Green, 20 Hartfield Road, FOREST ROW RH18 5DY."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Program"
+    },
+    {
+      "type": "text",
+      "html": "First shake 11.00 am (Doors open 10.15 am)<br>Second shake 2.00 pm."
+    },
+    {
+      "type": "text",
+      "html": "Please bring food to share."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "The ‘Venue’ is a youth centre in East Sussex for the Forest Row Council."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Extra"
+    },
+    {
+      "type": "text",
+      "html": "Nearest station East Grinstead."
+    }
+  ]
+}

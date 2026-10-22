@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ratu Bagus UI/UX Audit</title>
+<style>
+:root {
+  --bg: #fbf8f3; --surface: #ffffff; --sunken: #f3ede4; --ink: #1e1612; --body: #463c36; --muted: #75685f;
+  --line: #e6dccd; --accent: #c2410c;
+  --high: #b42318; --high-bg: #fde8e6; --med: #9a5b00; --med-bg: #fdf1dc; --low: #3f5f7a; --low-bg: #e6eef5;
+  --ok: #1f7a4d; --ok-bg: #e2f3ea;
+  --radius: 14px; --gutter: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161210; --surface: #201a17; --sunken: #2a231f; --ink: #f6efe8; --body: #d8cdc4; --muted: #a8998e;
+    --line: #3a302a; --accent: #fb8a5c;
+    --high: #ff9c92; --high-bg: #3d1a17; --med: #f4c26b; --med-bg: #372a12; --low: #a9c8e3; --low-bg: #1b2a37;
+    --ok: #8fdcb1; --ok-bg: #16301f;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161210; --surface: #201a17; --sunken: #2a231f; --ink: #f6efe8; --body: #d8cdc4; --muted: #a8998e;
+  --line: #3a302a; --accent: #fb8a5c;
+  --high: #ff9c92; --high-bg: #3d1a17; --med: #f4c26b; --med-bg: #372a12; --low: #a9c8e3; --low-bg: #1b2a37;
+  --ok: #8fdcb1; --ok-bg: #16301f;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--body); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 var(--gutter); }
+h1, h2, h3 { color: var(--ink); line-height: 1.2; letter-spacing: -0.015em; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 .5rem; }
+h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); margin: 3.5rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.08rem; margin: 0; }
+p { margin: 0 0 .8rem; text-wrap: pretty; }
+a { color: var(--accent); }
+code { font: .86em/1.4 ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--sunken); padding: .1em .35em; border-radius: 5px; overflow-wrap: anywhere; }
+header.top { padding: 3rem 0 1.5rem; }
+.eyebrow { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: .6rem; }
+.lede { font-size: 1.1rem; max-width: 44rem; }
+.meta { color: var(--muted); font-size: .9rem; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 10px; margin: 1.75rem 0; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.stat b { display: block; font-size: 1.75rem; color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.stat span { font-size: .86rem; color: var(--muted); }
+.stat.h b { color: var(--high); } .stat.m b { color: var(--med); } .stat.l b { color: var(--low); } .stat.ok b { color: var(--ok); }
+nav.toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; }
+nav.toc ol { margin: 0; padding-left: 1.2rem; columns: 2 14rem; column-gap: 2rem; }
+nav.toc li { margin: .15rem 0; }
+.top5 { counter-reset: n; list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.top5 li { counter-increment: n; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px 12px 52px; position: relative; }
+.top5 li::before { content: counter(n); position: absolute; left: 16px; top: 11px; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--bg); font-weight: 700; font-size: .85rem; display: grid; place-items: center; }
+.f { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 0 0 12px; }
+.f-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: .45rem; }
+.id { font: 600 .78rem/1 ui-monospace, Consolas, monospace; color: var(--muted); }
+.sev { font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+.sev.h { color: var(--high); background: var(--high-bg); } .sev.m { color: var(--med); background: var(--med-bg); } .sev.l { color: var(--low); background: var(--low-bg); } .sev.ok { color: var(--ok); background: var(--ok-bg); }
+.where { font-size: .86rem; color: var(--muted); margin-bottom: .55rem; }
+.fix { border-left: 3px solid var(--accent); padding: 2px 0 2px 12px; margin-top: .6rem; }
+.fix strong { color: var(--ink); }
+figure { margin: .8rem 0 .2rem; }
+figure img { display: block; max-width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+figcaption { font-size: .82rem; color: var(--muted); margin-top: .35rem; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 10px; }
+.table { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin: .8rem 0 1rem; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { text-align: left; padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: .76rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: var(--sunken); }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; border: 1px solid var(--line); }
+.callout { background: var(--sunken); border-radius: var(--radius); padding: 14px 18px; margin: 1rem 0; }
+.theme-toggle { position: fixed; right: 12px; bottom: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 8px 14px; font: inherit; font-size: .85rem; cursor: pointer; min-height: 40px; }
+footer.end { margin: 4rem 0 5rem; color: var(--muted); font-size: .88rem; }
+@media (max-width: 40rem) { .f { padding: 14px; } nav.toc ol { columns: 1; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">Site audit · 22 October 2026</p>
+  <h1>Ratu Bagus: UI/UX audit</h1>
+  <p class="lede">A full review of the redesigned Next.js site covering alignment, spacing, images, density, colour, typography, interaction and accessibility, plus what was done to shrink the deployment for Vercel.</p>
+  <p class="meta">Method: production build (<code>next build</code>, 71 static pages) served locally and driven with the agent-browser CLI. Every page in the sitemap was opened at 375px and 1440px with an automated check for overflow, image upscaling, tap-target size and missing alt text. Twelve representative pages were reviewed by eye at both sizes, and the components were read in the source. Colour contrast was calculated with the WCAG 2.x formula.</p>
+
+  <div class="stats">
+    <div class="stat h"><b>8</b><span>High severity</span></div>
+    <div class="stat m"><b>17</b><span>Medium severity</span></div>
+    <div class="stat l"><b>11</b><span>Low severity</span></div>
+    <div class="stat ok"><b>16.6 → 10.9 MB</b><span>public/media after optimising</span></div>
+  </div>
+
+  <div class="callout"><strong>Update, 22 October 2026:</strong> the fixes have now been applied. <a href="#status">Fix status</a> lists what changed for each finding and the few items that still need new photos or a decision from you.</div>
+
+  <nav class="toc" aria-label="Contents">
+    <ol>
+      <li><a href="#top5">Fix these first</a></li>
+      <li><a href="#images">Images: unsuitable or low resolution</a></li>
+      <li><a href="#layout">Layout and alignment</a></li>
+      <li><a href="#density">Spacing and congestion</a></li>
+      <li><a href="#color">Colour and contrast</a></li>
+      <li><a href="#type">Typography</a></li>
+      <li><a href="#ux">Interaction and UX</a></li>
+      <li><a href="#a11y">Accessibility and robustness</a></li>
+      <li><a href="#vercel">Vercel storage: what was done</a></li>
+      <li><a href="#status">Fix status</a></li>
+      <li><a href="#appendix">Appendix: measurements</a></li>
+    </ol>
+  </nav>
+</header>
+
+<section id="top5">
+  <h2>Fix these first</h2>
+  <ol class="top5">
+    <li><strong>Make page content visible without JavaScript.</strong> Every scroll-reveal block and every inner-page H1 is shipped hidden (<code>opacity:0</code> or <code>translateY(105%)</code>). Screen readers may also read the H1s as empty. See <a href="#A1">A1</a>, <a href="#A2">A2</a>.</li>
+    <li><strong>Replace the blown-up hero photos.</strong> Four category heroes and the "How to visit" band stretch 900–1200px photos to full width (1.46–1.62× upscaled), so they look blurry on every screen. See <a href="#I1">I1</a>, <a href="#I2">I2</a>.</li>
+    <li><strong>Fix the primary button contrast.</strong> White on saffron is 3.52:1, below the 4.5:1 minimum, and it's used for the main CTA on every page. See <a href="#C1">C1</a>.</li>
+    <li><strong>Unbreak the retreats rail.</strong> With reduced motion turned on, 7 of the 10 retreat cards can't be reached on desktop. With motion on, the rail adds about 3,700px of forced scrolling. See <a href="#L1">L1</a>, <a href="#D1">D1</a>.</li>
+    <li><strong>Swap the off-topic tiles.</strong> "The Ashram in Bali" shows a face close-up, "Zoom shakes" shows an "I ♥ myself so much" T-shirt, and the Near You countries are stock flowers. See <a href="#I3">I3</a>, <a href="#I5">I5</a>.</li>
+  </ol>
+</section>
+
+<!-- ============================== IMAGES ============================== -->
+<section id="images">
+  <h2>Images: unsuitable or low resolution</h2>
+  <p>Most source photos came from the old WordPress site at 600×400px. That suits small cards, but the new design puts many of them in large slots. Of 92 image placements on desktop, 75 render softer than a high-density (2×) screen can show, and 48 are upscaled even on a standard screen. The full list is in the <a href="#appendix">appendix</a>.</p>
+
+  <article class="f" id="I1">
+    <div class="f-head"><span class="id">I1</span><span class="sev h">High</span><h3>Category hero photos are stretched to full width and look blurry</h3></div>
+    <p class="where">/shaking-practice, /shake-days, /news, /shaking-near-you · <code>lib/site.ts:38–74</code>, <code>components/page-hero.tsx</code></p>
+    <p>The full-bleed hero is 1440×648 on a laptop, but its sources are small: <code>Ratu-Bagus-header-3.jpg</code> is 1000×400 (upscaled <b>1.62×</b>), <code>Smiling-group.jpg</code> 900×479 (<b>1.60×</b>), <code>Barong-2.jpg</code> 982×664 (<b>1.47×</b>) and <code>Ratu-welcoming.jpg</code> 1200×546 (<b>1.20×</b>). On a phone the 72svh hero crops a 1000×400 banner down to a narrow vertical slice, so "Our Practice" shows only a blurred patch of a face. The slow Ken Burns zoom (starting at 1.12×) makes it worse.</p>
+    <div class="pair">
+      <figure><img src="img/hero-practice.jpg" alt="Our Practice hero on desktop: very soft, oversized close-up of Ratu's face" loading="lazy" width="960" height="432"><figcaption>Desktop: 1000px source at 1440px wide.</figcaption></figure>
+      <figure><img src="img/hero-practice-mobile.jpg" alt="Our Practice hero on mobile: a blurred brown patch with no recognisable subject" loading="lazy" width="390" height="610" style="max-width:min(100%,260px)"><figcaption>Phone: the crop leaves no recognisable subject.</figcaption></figure>
+    </div>
+    <p class="fix"><strong>Fix:</strong> get originals at least 2400px wide for these four heroes (the ashram almost certainly has them), or switch category pages to the split <code>ArticleHero</code> layout so the photo sits in a frame no bigger than its native size. Remove <code>animate-kenburns</code> when the source is under 1.5× the slot width.</p>
+  </article>
+
+  <article class="f" id="I2">
+    <div class="f-head"><span class="id">I2</span><span class="sev h">High</span><h3>"How to visit" band is upscaled 1.46× and muddy</h3></div>
+    <p class="where">Home · <code>app/page.tsx:177</code></p>
+    <p><code>How-to-visit.jpg</code> is 1200×450. The parallax layer adds 14% overscan on top and bottom, so on desktop it's drawn at roughly 1750px wide. The 55% ink overlay then turns the hazy volcano photo a flat brown, and the band reads as a dark block with a big white circle in it.</p>
+    <figure><img src="img/how-to-visit.jpg" alt="How to visit band: hazy, brown-tinted volcano photo behind large white text" loading="lazy" width="960" height="338"></figure>
+    <p class="fix"><strong>Fix:</strong> use a sharper, brighter photo of 2000px or more (arrival at the gate, the Taman, the rice terraces). Lighten the overlay to a bottom-only gradient so the image carries colour, and cut the parallax overscan to 6–8%.</p>
+  </article>
+
+  <article class="f" id="I3">
+    <div class="f-head"><span class="id">I3</span><span class="sev h">High</span><h3>Bento tiles use photos that don't match their labels</h3></div>
+    <p class="where">Home, "Shake, laugh &amp; connect" · <code>app/page.tsx:30–40</code></p>
+    <ul>
+      <li><b>"The Ashram in Bali"</b> is a purple-tinted close-up of a man's face. It shows nothing of the ashram.</li>
+      <li><b>"Zoom shakes"</b> is a black T-shirt reading "I ♥ myself so much". It has no link to Zoom or online practice and reads like a joke.</li>
+      <li><b>"Ratu Bagus: his life and work"</b> is the wide 2-column tile, but the source is a 600×401, 26 KB video still. It's visibly blurred at about 650px wide.</li>
+    </ul>
+    <figure><img src="img/bento.jpg" alt="Home bento grid showing the mismatched tiles" loading="lazy" width="960" height="621"></figure>
+    <p class="fix"><strong>Fix:</strong> use the ashram gate or Taman for "The Ashram in Bali", and a laptop or video-call shot (or a branded graphic) for Zoom. Give the wide tile a landscape photo at least 1400px wide, or make that tile 1 column.</p>
+  </article>
+
+  <article class="f" id="I4">
+    <div class="f-head"><span class="id">I4</span><span class="sev m">Medium</span><h3>Home hero shows only a third of each panoramic banner</h3></div>
+    <p class="where">Home hero slider · <code>components/hero-slider.tsx</code>, <code>lib/site.ts</code> (SLIDES)</p>
+    <p>The slides are 1600×566 panoramas inside a 6:5 frame, so about 38% of each photo's width is visible. On 2× screens it's still upscaled about 1.8×. Slides 2, 4 and 5 use 1000×400 sources (<code>Ratu-Bagus-header-2.jpg</code>, <code>Ratu-on-couch.jpg</code>, <code>Ratu-in-front-cocos-tree.jpg</code>), which are softer still. Slide 1 looks fine at 1×; the others come out soft.</p>
+    <p class="fix"><strong>Fix:</strong> supply portrait or 4:3 crops at 1400px or more for each slide, or change the frame to a wide 21:9 strip under the text so the panoramas fit.</p>
+  </article>
+
+  <article class="f" id="I5">
+    <div class="f-head"><span class="id">I5</span><span class="sev m">Medium</span><h3>Near You country tiles are generic stock flowers</h3></div>
+    <p class="where">Home "Shaking near you" and /shaking-near-you</p>
+    <p>Australia is a red bottlebrush flower, Belgium a waterfall, Germany white umbellifers, France a sunflower and the UK lupins. None of them show people or a shake, so ten large tiles in a row say nothing about the community they link to. On a phone the grid is 5 rows of 4:5 tiles.</p>
+    <figure><img src="img/near-you-mobile.jpg" alt="Mobile grid of country tiles with flower and landscape stock photos" loading="lazy" width="390" height="1150" style="max-width:min(100%,280px)"></figure>
+    <p class="fix"><strong>Fix:</strong> ask each country contact for one group photo. Until then, use a compact list or chip layout (flag or emblem plus name plus city count) instead of photo tiles.</p>
+  </article>
+
+  <article class="f" id="I6">
+    <div class="f-head"><span class="id">I6</span><span class="sev m">Medium</span><h3>Retreat images are reused, collaged and cropped into portrait arches</h3></div>
+    <p class="where">Retreats rail, /retreats, retreat detail pages · <code>components/page-hero.tsx</code> (ArticleHero)</p>
+    <p><code>Birthday.jpg</code>, a two-photo collage with a visible vertical seam, is the image for three different Moergestel retreats, and <code>Morgestel.jpg</code> is used twice, so neighbouring rail cards look identical. The article hero then forces every 600×400 landscape thumbnail into a 4:5 portrait arch: about 1.1× upscale, 2.2× on retina. The collage seam runs straight down the arch, and <code>Taman-Cadzand</code> (761×311) is upscaled 1.41×.</p>
+    <figure><img src="img/retreat-arch.jpg" alt="Retreat page hero: arch image showing a visible seam between two photos" loading="lazy" width="960" height="360"></figure>
+    <p class="fix"><strong>Fix:</strong> give each retreat its own venue photo. For article heroes, use a landscape 3:2 rounded frame when the source is landscape, and keep the arch for portrait sources only.</p>
+  </article>
+
+  <article class="f" id="I7">
+    <div class="f-head"><span class="id">I7</span><span class="sev m">Medium</span><h3>Wrong alt text and a low-quality video still in "Stay at the Ashram"</h3></div>
+    <p class="where">Home · <code>app/page.tsx:205</code></p>
+    <p>The alt text says "The ashram restaurant overlooking the treetops", but the photo is a soft, compressed video still of five staff members behind a buffet table. It fills half the screen width at 720×544, the largest image on the page after the hero.</p>
+    <figure><img src="img/stay-alt.jpg" alt="The Stay section photo: staff standing behind a buffet table, soft video frame" loading="lazy" width="720" height="610" style="max-width:min(100%,420px)"></figure>
+    <p class="fix"><strong>Fix:</strong> use a real photo of a room, the pool or the restaurant view (this section sells accommodation), and write alt text that matches it.</p>
+  </article>
+
+  <article class="f" id="I8">
+    <div class="f-head"><span class="id">I8</span><span class="sev l">Low</span><h3>Article images and logos sit at random widths, left-aligned</h3></div>
+    <p class="where">All articles · <code>components/blocks.tsx:75</code></p>
+    <p><code>Figure</code> caps each image at its source width (300, 400, 461, 600px), so images inside the 768px text column end at different points and leave ragged gaps on the right. Logos (Yayasan, Koperasi) get the same rounded sand tile as photos and look like stickers.</p>
+    <div class="pair">
+      <figure><img src="img/ragged-images.jpg" alt="How to visit page: a narrow portrait image and a wider group photo, both left-aligned" loading="lazy" width="800" height="1500" style="max-width:min(100%,300px)"></figure>
+      <figure><img src="img/logo-tile.jpg" alt="Koperasi logo placed in a beige rounded tile" loading="lazy" width="800" height="1040" style="max-width:min(100%,300px)"></figure>
+    </div>
+    <p class="fix"><strong>Fix:</strong> centre images narrower than the column, or float them beside the text with a caption. Render logos without the background tile at a fixed height (about 120px).</p>
+  </article>
+
+  <article class="f" id="I9">
+    <div class="f-head"><span class="id">I9</span><span class="sev l">Low</span><h3>Other image choices</h3></div>
+    <ul>
+      <li><b>Accommodation page</b> opens with a photo of two children, not a room. Show a room first and move the children photo to the "Children are welcome" line.</li>
+      <li><b>Videos without a poster</b> (Vimeo) appear as a plain orange gradient labelled "Watch the video". Add a poster frame and a real title.</li>
+      <li><b>Footer arch</b> crops the 1600×566 gate panorama to its middle 28% (<code>components/site-footer.tsx:42</code>). A portrait gate photo would fit the arch.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============================== LAYOUT ============================== -->
+<section id="layout">
+  <h2>Layout and alignment</h2>
+
+  <article class="f" id="L1">
+    <div class="f-head"><span class="id">L1</span><span class="sev h">High</span><h3>Retreats rail: 7 of 10 cards unreachable with reduced motion on desktop</h3></div>
+    <p class="where">Home · <code>components/retreats-rail.tsx:52</code></p>
+    <p>At 1024px and wider the track gets <code>lg:overflow-visible</code>, and the GSAP pin only runs when motion is allowed. With <em>Reduce motion</em> turned on (an OS setting many people with vestibular disorders use), the track is 5,105px wide inside a 1,440px section with <code>overflow:hidden</code>. Only about 3 cards show, and nothing scrolls. Measured in the browser: <code>overflowX: visible</code>, <code>scrollWidth 5105</code>, <code>clientWidth 1440</code>.</p>
+    <p class="fix"><strong>Fix:</strong> use <code>lg:overflow-x-auto</code> by default and switch to <code>overflow-visible</code> only inside the GSAP <code>matchMedia</code> callback, or show the retreats as a wrapped grid when the pin is off.</p>
+  </article>
+
+  <article class="f" id="L2">
+    <div class="f-head"><span class="id">L2</span><span class="sev m">Medium</span><h3>Wide feature card has an empty gold half</h3></div>
+    <p class="where">/shaking-practice, /news, /retreats, every category grid · <code>components/post-card.tsx:45–47</code></p>
+    <p>When the post count isn't a multiple of 3, the first card spans 2 columns and is split 58% image, 42% text. The text side holds a title, a two-line excerpt and "Read more", with about 200px of empty gold between them. Its title also switches to light weight while every other card uses semibold, so the grid looks inconsistent.</p>
+    <figure><img src="img/wide-card.jpg" alt="Wide feature card: large image left, text right with a big empty gold area" loading="lazy" width="900" height="480"></figure>
+    <p class="fix"><strong>Fix:</strong> put the text over the image bottom (like the bento tiles), or show more of the excerpt (<code>line-clamp-4</code>) and the date in that space. Keep the same title weight on every card.</p>
+  </article>
+
+  <article class="f" id="L3">
+    <div class="f-head"><span class="id">L3</span><span class="sev m">Medium</span><h3>Article content sits off-grid with an empty column</h3></div>
+    <p class="where">All articles at 1280px and up · <code>components/article.tsx:91</code></p>
+    <p>The sidebar takes columns 1–3 and the article starts at column 5, so column 4 is an empty gap of about 120px. The text is then capped at 48rem inside an 8-column area, leaving about 90px empty on the right. The content block is neither centred nor aligned to the header and hero edges above it.</p>
+    <p class="fix"><strong>Fix:</strong> use <code>xl:col-span-9 xl:col-start-4</code> with a 46rem cap and a 3-column sidebar, or centre the text column and let the sidebar hang in the left margin.</p>
+  </article>
+
+  <article class="f" id="L4">
+    <div class="f-head"><span class="id">L4</span><span class="sev l">Low</span><h3>Smaller alignment issues</h3></div>
+    <ul>
+      <li><b>Stats row</b> (<code>app/page.tsx:84</code>): between 1280px and about 1400px, four stats squeeze into a 5/12 column and every label wraps ("Ashram / founded", "Open to the / West").</li>
+      <li><b>Slider labels</b> repeat the accent line above them ("01 Om Swastiastu Ratu Bagus"). Use short titles ("Soul", "Laughter", "Nature") or just numbers.</li>
+      <li><b>Footer legal links</b> wrap on phones, leaving "Privacy" alone on a second line.</li>
+      <li><b>Currency symbol</b> in the price list (£ at 0.875rem next to a 1.5rem figure) floats above the number's baseline on some rows.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============================== DENSITY ============================== -->
+<section id="density">
+  <h2>Spacing and congestion</h2>
+
+  <article class="f" id="D1">
+    <div class="f-head"><span class="id">D1</span><span class="sev h">High</span><h3>The home page is very long and tile-heavy</h3></div>
+    <p class="where">Home</p>
+    <p>The home page has <b>27 image tiles</b> (8 bento, 10 retreats, 9 countries) across 9 bands. It measures <b>9,525px on a phone</b> (about 11 screens) and <b>10,334px on desktop</b> with motion on. Of that, about 3,700px is the pinned retreats rail, where scrolling moves the cards sideways instead of the page down. Lenis smooth scrolling on top of that makes the page feel sluggish. On phones the bento stacks into 8 full-width 240px tiles in a row, about 2,000px of near-identical cards.</p>
+    <p class="fix"><strong>Fix:</strong> cut the bento to 5 tiles (feature, ashram, Ratu's life, quote, support) and show it as a 2-column grid on phones. Replace the pinned rail with a normal swipe or scroll row showing the next 4 retreats plus "See all". Turn the country grid into a compact list (see I5). Target about 6,000px on phones.</p>
+  </article>
+
+  <article class="f" id="D2">
+    <div class="f-head"><span class="id">D2</span><span class="sev m">Medium</span><h3>Walls of saturated gold and too many warm accents</h3></div>
+    <p class="where">Category grids, message page · <code>app/globals.css</code> (@theme)</p>
+    <p>Category pages are grids of identical <span class="swatch" style="background:#f1c214"></span>#f1c214 cards, and the palette has six warm accents (saffron, ember, amber, gold, sun, dragon) with no cool or neutral relief. Every section is either saturated or very dark, so nothing stands out as the main action. On the message page, the masonry puts three saffron cards together across the top row.</p>
+    <figure><img src="img/message-cards.jpg" alt="Message page: top row of three saturated orange cards, then white and gold" loading="lazy" width="960" height="473"></figure>
+    <p class="fix"><strong>Fix:</strong> make cards white or cream by default and reserve gold for hover and one highlight per grid. Pick saffron for actions, gold for highlights and ink for text, and retire amber, sun and dragon from UI chrome.</p>
+  </article>
+
+  <article class="f" id="D3">
+    <div class="f-head"><span class="id">D3</span><span class="sev m">Medium</span><h3>Footer bottom bar is cramped</h3></div>
+    <p class="where">Every page · <code>components/site-footer.tsx:127</code></p>
+    <p>The copyright and legal row has <code>py-2.5</code> (10px) above and below, right after a 40px-padded directory. It sits against the bottom edge of the browser, and on phones the 15px-tall links are hard to hit.</p>
+    <figure><img src="img/footer-bar.jpg" alt="Footer bottom bar with very little vertical padding" loading="lazy" width="960" height="113"></figure>
+    <p class="fix"><strong>Fix:</strong> use <code>py-6</code> (plus <code>pb-[max(1.5rem,env(safe-area-inset-bottom))]</code> on iOS) and give the legal links <code>min-h-11</code>.</p>
+  </article>
+
+  <article class="f" id="D4">
+    <div class="f-head"><span class="id">D4</span><span class="sev l">Low</span><h3>Gappy and repeated copy in the price list</h3></div>
+    <p class="where">/the-ashram/ashram-accommodation · <code>components/price-table.tsx:59</code>, <code>app/globals.css</code> (.prose-rb)</p>
+    <p>On phones the room names wrap to two lines with the prose line-height (1.75), so "Twin or double / (old building)" looks double-spaced. The hard-coded note "Children up to 6 stay free · ages 7–12 pay half price · prices follow exchange rates" repeats the paragraph just above it and the line just below it.</p>
+    <figure><img src="img/price-mobile.jpg" alt="Mobile price list with widely spaced wrapped labels and a repeated note" loading="lazy" width="390" height="840" style="max-width:min(100%,280px)"></figure>
+    <p class="fix"><strong>Fix:</strong> add <code>leading-snug</code> to the row name and detail, and drop either the note or the duplicate paragraphs.</p>
+  </article>
+</section>
+
+<!-- ============================== COLOR ============================== -->
+<section id="color">
+  <h2>Colour and contrast</h2>
+
+  <article class="f" id="C1">
+    <div class="f-head"><span class="id">C1</span><span class="sev h">High</span><h3>Primary buttons fail contrast: white on saffron is 3.52:1</h3></div>
+    <p class="where">Every page · <code>components/ui.tsx:7</code></p>
+    <p>The solid button ("Discover the practice", "See all retreats", "Send enquiry") puts 12.8px uppercase white text on <span class="swatch" style="background:#f74b13"></span>#f74b13. Text that small needs 4.5:1. The hover colour, ember <span class="swatch" style="background:#ce4310"></span>#ce4310, passes at 4.74:1.</p>
+    <p class="fix"><strong>Fix:</strong> use ember as the resting button colour and darken it further on hover (around <code>#a8360c</code>), or keep saffron and switch the label to ink (5.07:1).</p>
+  </article>
+
+  <article class="f" id="C2">
+    <div class="f-head"><span class="id">C2</span><span class="sev m">Medium</span><h3>Dates and labels on gold, sand and cream fail contrast</h3></div>
+    <p class="where"><code>components/post-card.tsx:46</code>, <code>components/article.tsx:57</code>, <code>app/globals.css</code> (.prose-rb h4)</p>
+    <ul>
+      <li>Card subtitles (retreat dates, the most useful line on the card): ember on gold, <b>2.81:1</b>.</li>
+      <li>Sidebar contents numbers: saffron on sand, <b>2.95:1</b>.</li>
+      <li>Article h4 ("The prices are per person and per day:", 17px bold): saffron on cream, <b>3.27:1</b>.</li>
+    </ul>
+    <p class="fix"><strong>Fix:</strong> use ink for text on gold, and ember or ink for small accent text on cream and sand. Keep saffron for shapes, icons and 24px+ type.</p>
+  </article>
+
+  <article class="f" id="C3">
+    <div class="f-head"><span class="id">C3</span><span class="sev l">Low</span><h3>Minor contrast misses</h3></div>
+    <ul>
+      <li>"Ratu Bagus" caption on saffron quote cards: white at 75% on saffron, <b>2.54:1</b> (<code>app/a-message-from-ratu/page.tsx:46</code>).</li>
+      <li>Daily-rhythm notes: muted on sand, <b>4.24:1</b> at 14px.</li>
+    </ul>
+  </article>
+</section>
+
+<!-- ============================== TYPE ============================== -->
+<section id="type">
+  <h2>Typography</h2>
+
+  <article class="f" id="T1">
+    <div class="f-head"><span class="id">T1</span><span class="sev m">Medium</span><h3>Buttons inside articles inherit link underline and colour</h3></div>
+    <p class="where">/the-ashram/ashram-accommodation and every article with a button block · <code>app/globals.css:194</code></p>
+    <p><code>.prose-rb a</code> adds an underline and ember colour to every link in an article, including the ghost <code>Button</code>s ("HOW TO VISIT THE ASHRAM", "CONTACT INFORMATION"). They end up underlined capitals inside a pill, which doesn't match the buttons anywhere else on the site.</p>
+    <figure><img src="img/underlined-buttons.jpg" alt="Two pill buttons whose labels are underlined" loading="lazy" width="360" height="250" style="max-width:min(100%,360px)"></figure>
+    <p class="fix"><strong>Fix:</strong> scope the rule to <code>.prose-rb a:not([class])</code>, or add <code>no-underline</code> to the Button classes.</p>
+  </article>
+
+  <article class="f" id="T2">
+    <div class="f-head"><span class="id">T2</span><span class="sev m">Medium</span><h3>Every action is tiny tracked capitals</h3></div>
+    <p class="where"><code>components/ui.tsx:29</code>, card "Read more", header Contact pill</p>
+    <p>Every button and card link is 12–13px uppercase with 0.16em letter-spacing. Long labels like "INTERNATIONAL SHAKING AGENDA" and "LOCAL CONTACTS &amp; GROUPS" are slow to read, and because every action looks the same, the main one doesn't stand out.</p>
+    <p class="fix"><strong>Fix:</strong> use sentence-case 15px semibold for buttons and keep tracked capitals for small eyebrow labels only.</p>
+  </article>
+</section>
+
+<!-- ============================== UX ============================== -->
+<section id="ux">
+  <h2>Interaction and UX</h2>
+
+  <article class="f" id="U1">
+    <div class="f-head"><span class="id">U1</span><span class="sev m">Medium</span><h3>The contact form only opens an email draft</h3></div>
+    <p class="where">/contact · <code>components/contact-form.tsx:39</code></p>
+    <p>"Send enquiry" builds a <code>mailto:</code> link. Anyone who uses webmail without a desktop mail app (most Gmail and Outlook.com users on Windows) gets nothing, or a "choose an app" dialog. The page still says "Your mail app should now be open — just press send", and nothing is actually sent.</p>
+    <p class="fix"><strong>Fix:</strong> post to a Next.js route handler or server action that relays to <code>website@ratubagus.com</code> (Resend, Formspree or similar). Show a real success or error state, and keep the email address visible as a fallback.</p>
+  </article>
+
+  <article class="f" id="U2">
+    <div class="f-head"><span class="id">U2</span><span class="sev m">Medium</span><h3>Auto-moving content can't be paused on touch or keyboard</h3></div>
+    <p class="where"><code>components/hero-slider.tsx:11</code>, <code>components/quote-marquee.tsx:7</code></p>
+    <p>The hero advances every 6.5s and the quote marquee scrolls forever. Both pause only on mouse hover (the hero also pauses on focus). Phone users can't stop either one. WCAG 2.2.2 requires a pause control for motion that lasts more than 5 seconds. The home page H1 also changes with every slide, so the page's main heading never stays the same.</p>
+    <p class="fix"><strong>Fix:</strong> add a small pause/play button to the hero's progress bar and stop the marquee after one loop (or add a pause control). Use one fixed, visually hidden H1 ("Ratu Bagus Ashram — Energy Meditation in Bali") and make the slide titles <code>p</code> or <code>h2</code>.</p>
+  </article>
+
+  <article class="f" id="U3">
+    <div class="f-head"><span class="id">U3</span><span class="sev m">Medium</span><h3>Tap targets below 44px</h3></div>
+    <p class="where">Footer, article back links · <code>components/site-footer.tsx:76</code></p>
+    <p>These were measured on every page at 375px: footer nav links 32px tall, footer email links 19px, legal links 15px (with only 8px between them), and the "← Back" breadcrumbs above article titles 20px.</p>
+    <p class="fix"><strong>Fix:</strong> give these links <code>min-h-11</code> with <code>inline-flex items-center</code>, and use <code>gap-y-3</code> between the legal links.</p>
+  </article>
+
+  <article class="f" id="U4">
+    <div class="f-head"><span class="id">U4</span><span class="sev l">Low</span><h3>No in-page navigation on phones</h3></div>
+    <p class="where"><code>components/article.tsx:52</code></p>
+    <p>The "On this page" contents list is <code>hidden lg:block</code>, so long guides like How to visit (6 sections) have no jump links on phones. The sidebar's booking card also moves below the whole article there.</p>
+    <p class="fix"><strong>Fix:</strong> show the contents as a collapsible <code>&lt;details&gt;</code> under the hero on small screens.</p>
+  </article>
+</section>
+
+<!-- ============================== A11Y ============================== -->
+<section id="a11y">
+  <h2>Accessibility and robustness</h2>
+
+  <article class="f" id="A1">
+    <div class="f-head"><span class="id">A1</span><span class="sev h">High</span><h3>Inner-page H1s are hidden from screen readers and invisible before JavaScript</h3></div>
+    <p class="where">Every category, article and utility page · <code>components/motion.tsx:59</code>, <code>:64</code></p>
+    <p><code>RiseText</code> puts the heading text in an <code>aria-label</code> on a plain <code>&lt;span&gt;</code> and marks every word <code>aria-hidden</code>. ARIA doesn't allow naming a generic span, and several screen readers ignore that label, so the H1 can be announced as empty. The server HTML also ships each word at <code>translateY(105%)</code> inside an <code>overflow:hidden</code> box, so the title is invisible until JavaScript runs.</p>
+    <p class="fix"><strong>Fix:</strong> render the real text once in a visually hidden span (<code>sr-only</code>) and the animated words in an <code>aria-hidden</code> sibling. Start the animation from a CSS class that's only added after mount, so the server HTML shows the title.</p>
+  </article>
+
+  <article class="f" id="A2">
+    <div class="f-head"><span class="id">A2</span><span class="sev h">High</span><h3>Scroll-reveal content is shipped at opacity 0</h3></div>
+    <p class="where">Site-wide · <code>components/motion.tsx:44</code></p>
+    <p>The home page's server HTML has 28 blocks with an inline <code>opacity:0</code>, and the same goes for every card grid and article chapter. If the JavaScript is slow, fails or is blocked (old phones, poor connections in Bali, some reader modes and link previews), those sections stay blank. It also delays Largest Contentful Paint for anything below the hero.</p>
+    <p class="fix"><strong>Fix:</strong> apply the hidden state in CSS only when JS is present (for example <code>html.js [data-reveal]{opacity:0}</code>, with a class set by an inline script), or use <code>initial={false}</code> on the server and animate from a mounted flag.</p>
+  </article>
+
+  <article class="f" id="A3">
+    <div class="f-head"><span class="id">A3</span><span class="sev l">Low</span><h3>Three animation libraries for one site</h3></div>
+    <p class="where"><code>package.json</code>, <code>components/motion.tsx:10</code>, <code>components/retreats-rail.tsx</code></p>
+    <p>motion, GSAP with ScrollTrigger, and Lenis are all loaded. Shared JS is 204 kB and the home page loads 240 kB. GSAP only drives the retreats rail, and Lenis replaces native scrolling, which some users find disorienting.</p>
+    <p class="fix"><strong>Fix:</strong> drop GSAP once the rail is a normal scroller (L1/D1) and drop Lenis. motion alone covers the rest. Expect roughly 60–80 kB less JS.</p>
+  </article>
+</section>
+
+<!-- ============================== VERCEL ============================== -->
+<section id="vercel">
+  <h2>Vercel storage: what was done</h2>
+  <p>These changes are already applied in the project. The production build passes (71 pages), every media reference resolves, and the pages with converted images were checked in the browser with no broken images.</p>
+
+  <div class="table">
+    <table>
+      <thead><tr><th>Item</th><th>Before</th><th>After</th><th>Change</th></tr></thead>
+      <tbody>
+        <tr><td><code>public/media</code> total</td><td class="num">16.6 MB · 117 files</td><td class="num">10.9 MB · 112 files</td><td>−5.7 MB (−34%)</td></tr>
+        <tr><td>Images in <code>public/media</code></td><td class="num">10.9 MB</td><td class="num">5.2 MB</td><td>−52%</td></tr>
+        <tr><td>Unused files deleted (<code>Yayasan-logo-scaled.png</code>, <code>Ratu-Bagus-Favicon.png</code>, <code>Ratu-Bagus-icon.jpg</code>, <code>Ratu-Bagus-header-1.jpg</code>, <code>Ratu-Bagus-header-4.jpg</code>)</td><td class="num">475 KB</td><td class="num">0</td><td>removed</td></tr>
+        <tr><td><code>Yayasan-logo.png</code> (5656px wide, shown at 300px)</td><td class="num">1,623 KB</td><td class="num">26 KB</td><td>resized to 600px</td></tr>
+        <tr><td>3 opaque PNG photos → JPEG (Cadzand, Forest Row, Ballyvara), references updated in <code>content/</code></td><td class="num">1,157 KB</td><td class="num">104 KB</td><td>−91%</td></tr>
+        <tr><td>JPEGs re-encoded (mozjpeg q80, metadata stripped, replaced only if at least 5% smaller)</td><td class="num">7.4 MB</td><td class="num">5.0 MB</td><td>−33%</td></tr>
+        <tr><td>Koperasi logo</td><td class="num">264 KB</td><td class="num">81 KB</td><td>palette PNG at 2× display size</td></tr>
+        <tr><td><code>app/icon.png</code> / <code>app/apple-icon.png</code></td><td class="num">90 + 90 KB</td><td class="num">31 + 20 KB</td><td>apple icon now 180px</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Image optimisation config (<code>next.config.ts</code>)</h3>
+  <p>Vercel stores one cached copy per width × format × quality for every image it optimises. Next.js defaults allow 16 widths up to 3840px in AVIF and WebP, which is up to 32 copies per photo, while no source here is wider than 1600px.</p>
+  <ul>
+    <li><code>formats: ["image/webp"]</code>: one format instead of two.</li>
+    <li><code>deviceSizes: [640, 828, 1080, 1280, 1600]</code> and <code>imageSizes: [96, 256, 384]</code>: 8 widths. Requests for 3840px are now refused (verified: HTTP 400).</li>
+    <li><code>qualities: [75, 90]</code>: only the two qualities the code uses.</li>
+    <li><code>minimumCacheTTL</code> of 31 days, so images aren't re-optimised every few minutes.</li>
+  </ul>
+
+  <h3>Deployment files</h3>
+  <ul>
+    <li>New <code>.vercelignore</code> leaves out <code>/scripts</code>, <code>/audit</code> (this report and its screenshots) and <code>README.md</code>.</li>
+    <li><code>.next</code> (68 MB locally) and <code>node_modules</code> (445 MB) were already git-ignored, and Vercel builds them itself.</li>
+    <li>New <code>scripts/optimize-media.mjs</code> repeats the compression. The WordPress importer (<code>scripts/import-content.mjs</code>) downloads full-size originals, so run <code>node scripts/optimize-media.mjs</code> after any re-import. The importer no longer fetches the 5 unused files.</li>
+  </ul>
+
+  <div class="callout">
+    <p><strong>Your decision: two MP3s, 4.6 MB.</strong> <code>2025/07/Om_Dum_Durgayei_Namaha.mp3</code> (2.3 MB) and <code>2026/02/Om-Dum-Durgayei-Namaha.mp3</code> (2.3 MB) are different files of the same mantra, used on two pages. They're now the largest assets. If they're the same recording, point both pages at one file. Otherwise re-encode them at 96 kbps mono (about 1 MB each) or embed them from SoundCloud or YouTube. PDFs (1.1 MB in total) were left alone.</p>
+    <p style="margin:0"><strong>Backup:</strong> the untouched originals (all 117 media files, the content JSON and both icons) are in <code>D:\AAA\_ratubagus-media-original</code>, outside the repo.</p>
+  </div>
+</section>
+
+<!-- ============================== STATUS ============================== -->
+<section id="status">
+  <h2>Fix status</h2>
+  <p>Re-checked against the production build after the changes: <code>tsc</code> and ESLint pass, all 71 pages build, and none of the 64 sitemap pages ship hidden content in their HTML (it was 28 hidden blocks on the home page alone).</p>
+  <div class="table">
+    <table>
+      <thead><tr><th>Finding</th><th>Status</th><th>What changed</th></tr></thead>
+      <tbody>
+        <tr><td>A1 Hidden H1s</td><td><span class="sev ok">Fixed</span></td><td>Headings ship as real text with a screen-reader copy; the word animation is decoration only (<code>components/reveal.tsx</code>).</td></tr>
+        <tr><td>A2 Opacity-0 content</td><td><span class="sev ok">Fixed</span></td><td>Reveals are CSS-only and need <code>html.js</code>, which the layout sets before paint and removes again if the app hasn't started within 4s.</td></tr>
+        <tr><td>A3 Three animation libraries</td><td><span class="sev ok">Fixed</span></td><td>GSAP and Lenis removed. Home first-load JS went from 240 kB to 191 kB.</td></tr>
+        <tr><td>I1 Blurry category heroes</td><td><span class="sev ok">Fixed</span></td><td>Split hero with a 16:9 frame that never upscales; Ken Burns zoom removed. Larger originals would still be sharper on 2× screens.</td></tr>
+        <tr><td>I2 "How to visit" band</td><td><span class="sev ok">Fixed</span></td><td>Now the 1600px ashram-gate photo in a shallower band, with a bottom gradient instead of a flat brown wash.</td></tr>
+        <tr><td>I3 Mismatched bento tiles</td><td><span class="sev ok">Fixed</span></td><td>"The Ashram in Bali" shows the ashram buildings, "his life and work" uses the 960px Ratu-teaching photo, and Zoom is an icon tile.</td></tr>
+        <tr><td>I4 Hero crops</td><td><span class="sev ok">Fixed</span></td><td>16:10 frame shows most of each panorama; the next slide's photo is preloaded so the crossfade never shows an empty frame.</td></tr>
+        <tr><td>I5 Stock-flower country tiles</td><td><span class="sev m">Partly</span></td><td>The home page uses a compact country list. The /shaking-near-you category page still shows the stock photos until group photos are supplied.</td></tr>
+        <tr><td>I6 Reused and collaged retreat images</td><td><span class="sev m">Partly</span></td><td>Article heroes use a 3:2 frame, so there's no arch crop and no upscaling. <code>Birthday.jpg</code> still serves three retreats, which needs venue photos.</td></tr>
+        <tr><td>I7 Wrong alt text in Stay</td><td><span class="sev ok">Fixed</span></td><td>Framed villa photo with matching alt text.</td></tr>
+        <tr><td>I8 Ragged images and logo tiles</td><td><span class="sev ok">Fixed</span></td><td>Narrow images are centred; logos render plain at a fixed height.</td></tr>
+        <tr><td>I9 Other image choices</td><td><span class="sev m">Partly</span></td><td>The accommodation page opens on rooms and the footer arch uses a portrait temple photo. Vimeo videos still have no poster frame.</td></tr>
+        <tr><td>L1 Unreachable retreat cards</td><td><span class="sev ok">Fixed</span></td><td>Native scroller on every screen, with previous/next buttons; verified scrolling with reduced motion on.</td></tr>
+        <tr><td>L2 Empty wide card</td><td><span class="sev ok">Fixed</span></td><td>Content is grouped and centred, with a longer excerpt and the same title weight as other cards.</td></tr>
+        <tr><td>L3 Off-grid article column</td><td><span class="sev ok">Fixed</span></td><td>9-column article area with the text centred in it.</td></tr>
+        <tr><td>L4 Smaller alignment issues</td><td><span class="sev ok">Fixed</span></td><td>Stats are 2×2, slider labels are short, and legal links sit in a grid on phones.</td></tr>
+        <tr><td>D1 Long, tile-heavy home page</td><td><span class="sev ok">Fixed</span></td><td>Desktop length went from 10,334px to 6,021px. Phones get a 2-column bento, compact rhythm rows and a country list (9,525px → 7,740px).</td></tr>
+        <tr><td>D2 Gold walls</td><td><span class="sev ok">Fixed</span></td><td>Cards are white by default with gold on hover, and the message cards are mostly white.</td></tr>
+        <tr><td>D3 Cramped footer bar</td><td><span class="sev ok">Fixed</span></td><td>Proper padding plus the iOS safe area.</td></tr>
+        <tr><td>D4 Price list spacing and repetition</td><td><span class="sev ok">Fixed</span></td><td>Tighter line-height; the duplicate note is removed.</td></tr>
+        <tr><td>C1–C3 Contrast</td><td><span class="sev ok">Fixed</span></td><td>Buttons are ember (4.74:1). A new <code>kiln</code> token (#a8360c) is used for small accent text on light backgrounds; text on gold and saffron is ink.</td></tr>
+        <tr><td>T1 Underlined buttons</td><td><span class="sev ok">Fixed</span></td><td>The prose link style only applies to plain links.</td></tr>
+        <tr><td>T2 Tiny tracked capitals</td><td><span class="sev ok">Fixed</span></td><td>Buttons use 15px sentence-case semibold.</td></tr>
+        <tr><td>U1 mailto-only form</td><td><span class="sev m">Needs a key</span></td><td>The form posts to <code>/api/contact</code> (Resend). Add <code>RESEND_API_KEY</code> (and optionally <code>CONTACT_FROM</code>) in Vercel. Until then it falls back to the mail app and says so honestly.</td></tr>
+        <tr><td>U2 Unpausable motion</td><td><span class="sev ok">Fixed</span></td><td>Pause buttons on the hero and the marquee; one fixed, visually hidden H1 on the home page.</td></tr>
+        <tr><td>U3 Small tap targets</td><td><span class="sev ok">Fixed</span></td><td>Footer, legal, email and breadcrumb links are 44px tall.</td></tr>
+        <tr><td>U4 No contents on phones</td><td><span class="sev ok">Fixed</span></td><td>A collapsible "On this page" under the hero.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============================== APPENDIX ============================== -->
+<section id="appendix">
+  <h2>Appendix: measurements</h2>
+
+  <h3>Most upscaled images (desktop 1440px, 1× screen)</h3>
+  <p class="meta">Scale = how much the browser stretches the original to cover its box. Above 1.0 is blurry on every screen, and above 0.8 is soft on 2× screens.</p>
+  <div class="table">
+    <table>
+      <thead><tr><th>Image</th><th>Where</th><th>Source</th><th>Box</th><th>Scale</th></tr></thead>
+      <tbody>
+        <tr><td><code>2025/04/Ratu-Bagus-header-3.jpg</code></td><td>/shaking-practice hero</td><td class="num">1000×400</td><td class="num">1440×648</td><td class="num"><b>1.62×</b></td></tr>
+        <tr><td><code>2025/06/Smiling-group.jpg</code></td><td>/shake-days hero</td><td class="num">900×479</td><td class="num">1440×648</td><td class="num"><b>1.60×</b></td></tr>
+        <tr><td><code>2025/11/Barong-2.jpg</code></td><td>/news hero</td><td class="num">982×664</td><td class="num">1440×648</td><td class="num"><b>1.47×</b></td></tr>
+        <tr><td><code>2025/04/How-to-visit.jpg</code></td><td>Home band</td><td class="num">1200×450</td><td class="num">1440×655</td><td class="num"><b>1.46×</b></td></tr>
+        <tr><td><code>2024/05/Taman-Cadzand</code></td><td>Cadzand retreat arch</td><td class="num">761×311</td><td class="num">352×440</td><td class="num"><b>1.41×</b></td></tr>
+        <tr><td><code>2025/07/Ratu-sitting.jpg</code></td><td>Ratu's life article</td><td class="num">300×450</td><td class="num">378×284</td><td class="num">1.26×</td></tr>
+        <tr><td><code>2025/06/Birthday.jpg</code></td><td>/retreats wide card</td><td class="num">600×400</td><td class="num">504×494</td><td class="num">1.24×</td></tr>
+        <tr><td><code>2025/07/Ratu-welcoming.jpg</code></td><td>/shaking-near-you hero</td><td class="num">1200×546</td><td class="num">1440×648</td><td class="num">1.20×</td></tr>
+        <tr><td><code>2025/06/Morgestel.jpg</code></td><td>/retreats</td><td class="num">600×400</td><td class="num">504×468</td><td class="num">1.17×</td></tr>
+        <tr><td><code>Ratu-smile</code>, <code>Ashram-gate</code>, <code>Mount-Agung</code></td><td>/ratu-bagus, /the-ashram, /retreats heroes</td><td class="num">1600×566</td><td class="num">1440×648</td><td class="num">1.14×</td></tr>
+        <tr><td>Every 600×400 article thumbnail (≈ 35 posts)</td><td>Article hero arch</td><td class="num">600×400</td><td class="num">352×440</td><td class="num">1.10×</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Contrast pairs in use</h3>
+  <div class="table">
+    <table>
+      <thead><tr><th>Text on background</th><th>Used for</th><th>Ratio</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td><span class="swatch" style="background:#fff"></span>white on <span class="swatch" style="background:#f74b13"></span>saffron</td><td>Primary buttons, saffron quote cards</td><td class="num">3.52</td><td><span class="sev h">Fail (small text)</span></td></tr>
+        <tr><td><span class="swatch" style="background:#ce4310"></span>ember on <span class="swatch" style="background:#f1c214"></span>gold</td><td>Card subtitles and dates</td><td class="num">2.81</td><td><span class="sev h">Fail</span></td></tr>
+        <tr><td><span class="swatch" style="background:#f74b13"></span>saffron on <span class="swatch" style="background:#f3eadb"></span>sand</td><td>Sidebar contents numbers</td><td class="num">2.95</td><td><span class="sev h">Fail</span></td></tr>
+        <tr><td>white 75% on saffron</td><td>Quote card caption</td><td class="num">2.54</td><td><span class="sev h">Fail</span></td></tr>
+        <tr><td><span class="swatch" style="background:#f74b13"></span>saffron on <span class="swatch" style="background:#fbf6ee"></span>cream</td><td>Article h4, accents</td><td class="num">3.27</td><td><span class="sev m">Large text only</span></td></tr>
+        <tr><td><span class="swatch" style="background:#7a6c63"></span>muted on <span class="swatch" style="background:#f3eadb"></span>sand</td><td>Rhythm notes</td><td class="num">4.24</td><td><span class="sev m">Large text only</span></td></tr>
+        <tr><td>white on <span class="swatch" style="background:#ce4310"></span>ember</td><td>Button hover, Contact pill</td><td class="num">4.74</td><td><span class="sev ok">Pass</span></td></tr>
+        <tr><td>muted on cream</td><td>Stat labels, notes</td><td class="num">4.70</td><td><span class="sev ok">Pass</span></td></tr>
+        <tr><td><span class="swatch" style="background:#1e1612"></span>ink on saffron</td><td>Footer invitation copy</td><td class="num">5.07</td><td><span class="sev ok">Pass</span></td></tr>
+        <tr><td>ink 75% on gold</td><td>Card excerpts</td><td class="num">5.85</td><td><span class="sev ok">Pass</span></td></tr>
+        <tr><td>amber on ink</td><td>Retreat place label</td><td class="num">7.57</td><td><span class="sev ok">Pass</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>What passed</h3>
+  <ul>
+    <li>No horizontal scrolling on any page at 375px or 1440px.</li>
+    <li>Every <code>&lt;img&gt;</code> has an <code>alt</code> attribute. Decorative ones are correctly empty.</li>
+    <li>Skip link, visible focus ring, <code>prefers-reduced-motion</code> handling in CSS, lazy YouTube embeds and <code>youtube-nocookie</code> are all in place.</li>
+    <li>Header contact buttons, currency toggle, hero CTAs and the mobile menu all meet 40–48px touch size.</li>
+  </ul>
+</section>
+
+<footer class="end">
+  <p>Audit run against the local production build on 22 October 2026. Screenshots in <code>audit/img/</code> were taken at 1440×900 and 390×844 with reduced motion emulated, so scroll animations didn't hide content in the captures. File references point to the source as of this audit.</p>
+</footer>
+
+</div>
+<button class="theme-toggle" type="button" id="theme">Toggle theme</button>
+<script>
+  (function () {
+    var b = document.getElementById("theme"), r = document.documentElement;
+    try { var s = localStorage.getItem("audit-theme"); if (s) r.setAttribute("data-theme", s); } catch (e) {}
+    b.addEventListener("click", function () {
+      var dark = r.getAttribute("data-theme") ? r.getAttribute("data-theme") === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      var next = dark ? "light" : "dark";
+      r.setAttribute("data-theme", next);
+      try { localStorage.setItem("audit-theme", next); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

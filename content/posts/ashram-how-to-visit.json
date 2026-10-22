@@ -1,0 +1,140 @@
+{
+  "slug": "ashram-how-to-visit",
+  "category": "the-ashram",
+  "featured": false,
+  "title": "Ashram – How to Visit",
+  "subtitle": "",
+  "date": "2025-06-27T13:29:06",
+  "excerpt": "Booking your stay, transfer from/to the airport, visa requirements, dress code.",
+  "image": "/media/2025/06/How-to-visit-600.jpg",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<em><strong>Please note:</strong> During your stay at the ashram you need to wear a sarong at all times.</em>"
+    },
+    {
+      "type": "text",
+      "html": "There is a lovely selection of sarongs to buy in the ashram shop."
+    },
+    {
+      "type": "text",
+      "html": "Smoking and consumption of alcohol is not allowed within the ashram compound."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "How to book your stay"
+    },
+    {
+      "type": "text",
+      "html": "Please e-mail <a href=\"mailto:ratuashram@yahoo.com\">ratuashram@yahoo.com</a> (or <strong>phone/whatsapp Ketut +62 (0)8133-729 5947</strong> in the ashram) a month or so before arriving with your accomodation preference and arrival details – name, date, airline, time and flight number. During busy times not all room types may be available, so it is strongly advised to book in advance. Once we receive your flight details, we consider your reservation as confirmed, but please confirm your visit again around a week before arriving. We can arrange for an airport transfer for a fee of around £34 / €43 / AUD 60 / IDR 600,000 one way."
+    },
+    {
+      "type": "text",
+      "html": "A <strong>minimum stay</strong> of five days is mandatory for first-time visitors."
+    },
+    {
+      "type": "button",
+      "href": "/the-ashram/ashram-accommodation",
+      "label": "Accommodation and Prices"
+    },
+    {
+      "type": "button",
+      "href": "/the-ashram/ashram-contact-details",
+      "label": "Contact Information"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/04/Komang.jpg",
+      "alt": "Komang",
+      "width": 300,
+      "height": 404
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transfer from/to the airport"
+    },
+    {
+      "type": "text",
+      "html": "The ashram is around a 2-hour journey from Denpasar airport. On arrival at the airport, a driver will wait for you at the meeting point, holding a Ratu Bagus Ashram sign. The airport transfer fee is around IDR 600,000 one way payable in the ashram on arrival. This can be shared if there are several people in your party. If at all possible, please arrange your flights in such a way that your arrival is no later than 11 pm and your departure no earlier than 9 am. We can occasionally arrange for a late night arrival or drop-off, but there will be an additional charge payable to the driver."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Important information"
+    },
+    {
+      "type": "text",
+      "html": "Medical care in Indonesia is very expensive for foreigners. When you come to the ashram, please make sure you take out a travel insurance that covers medical costs in Indonesia."
+    },
+    {
+      "type": "text",
+      "html": "In the ashram, internet is available for a fee. You can also purchase a local SIM card at the airport after arrival."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Visa requirements"
+    },
+    {
+      "type": "text",
+      "html": "<em><strong>Please note:</strong> Your passport needs to be valid for at least 6 months from date of leaving Indonesia.</em>"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/04/Group-in-Ashram.jpg",
+      "alt": "Group in Ashram",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "type": "text",
+      "html": "You need a visa to enter Indonesia."
+    },
+    {
+      "type": "text",
+      "html": "Useful information about visa can be found on the following websites:<br><a href=\"http://evisa.imigrasi.go.id\">The Official e-Visa Website for Indonesia</a><br><a href=\"https://www.welcomebacktobali.com/blog/official-sites-useful-links\">Welcome back to Bali</a>"
+    },
+    {
+      "type": "text",
+      "html": "If you have visa related questions or need a sponsorship letter, please contact Nyoman Alit at the ashram via whatsapp at ‪+62 819-3919-3968‬. He may be able to assist you."
+    },
+    {
+      "type": "text",
+      "html": "If you intend to extend your visitor visa while in Bali, please keep the ticket and boarding pass of your incoming flight. The immigration authority will want to see both before extending your visa."
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/04/Villa.jpg",
+      "alt": "Villa",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Payment and currencies"
+    },
+    {
+      "type": "text",
+      "html": "The currency of Bali is the Indonesian Rupiah."
+    },
+    {
+      "type": "text",
+      "html": "The ashram also accepts credit cards, but there is a surcharge for bank charges. It is best to pay for your stay in Indonesian Rupiah or via bank transfer in advance of your stay. Occasionally Euros, UK pound, Australian or US dollars are also accepted.<br>Payments for your stay only can be made to the PT Taman Telaga Mas (<a href=\"/media/2025/10/251029-Account_details_PT_Taman_Telaga_Mas_for_visitors_V2.1.pdf\">details here</a>)"
+    },
+    {
+      "type": "text",
+      "html": "When you go to the ashram, your help is needed to make it all workable e.g. pay for your stay in one currency and use one payment method. Please read this document for <a href=\"/media/2025/10/251029-Account_details_PT_Taman_Telaga_Mas_for_visitors_V2.1.pdf\">details</a>."
+    },
+    {
+      "type": "text",
+      "html": "Payment for items from the ashram shop can be made only in Indonesian Rupiah."
+    },
+    {
+      "type": "text",
+      "html": "There are plenty of ATMs in Bali, although the nearest one to the ashram is over 1 hour away. However many of them allow you to withdraw only small amounts of cash in one transaction."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "barbican-london-shake-days",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Barbican, London Shake Days",
+  "subtitle": "UK",
+  "date": "2025-06-30T10:03:57",
+  "excerpt": "Golden Community Centre",
+  "image": "/media/2025/06/Barbican.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Dates in 2026",
+          "Saturday 18 April"
+        ],
+        [
+          "Contact",
+          "Roberta Boyce"
+        ],
+        [
+          "Phone",
+          "+44 7988897595"
+        ],
+        [
+          "Email",
+          "<a href=\"mailto:robertaboyce@gmail.com\">robertaboyce@gmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "£20"
+        ],
+        [
+          "Location",
+          "Golden Community Centre, Fann Street, London, EC1 0SA"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Program"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Start:</strong> 10.00 am<br><strong>End:</strong> 16.30 pm"
+    },
+    {
+      "type": "text",
+      "html": "<em>Please bring lunch to share</em>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "Golden Community Centre<br>Fann Street, London, EC1 0SA"
+    }
+  ]
+}

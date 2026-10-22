@@ -1,0 +1,98 @@
+{
+  "slug": "your-local-contact-and-groups",
+  "category": "shaking-near-you",
+  "featured": false,
+  "title": "-> Your Local Contact and Groups",
+  "subtitle": "",
+  "date": "2025-06-30T09:19:18",
+  "excerpt": "Look here for a contact or a regular group shake in your area.",
+  "image": "/media/2025/06/Local-Contact-and-Groups.jpg",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "Select a country from the list below for your nearest contact or group."
+    },
+    {
+      "type": "text",
+      "html": "It’s always advisable to contact the person listed before attending a group, particularly for the first time, as times and dates are sometimes subject to change without prior notice."
+    },
+    {
+      "type": "text",
+      "html": "If there is no shaking group in your country, please contact your country coordinator to find out if any shakers live close by."
+    },
+    {
+      "type": "text",
+      "html": "For retreats, practise days and events in addition to the normal group meetings go to <a href=\"/retreats\">Retreats</a>"
+    },
+    {
+      "type": "table",
+      "head": true,
+      "rows": [
+        [
+          "Country",
+          "Contact"
+        ],
+        [
+          "<a href=\"/shaking-near-you/australia\">Australia</a>",
+          "<a href=\"mailto:australia@ratubagus.com\">australia@ratubagus.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/belgie-belgium\">Belgium</a>",
+          "<a href=\"mailto:belgium@ratubagus.com\">belgium@ratubagus.com</a>"
+        ],
+        [
+          "Denmark",
+          "<a href=\"mailto:denmark@ratubagus.com\">denmark@ratubagus.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/france\">France</a>",
+          "<a href=\"mailto:france@ratubagus.com\">france@ratubagus.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/deutschland-germany\">Germany</a>",
+          "<a href=\"mailto:germany@ratubagus.com\">germany@ratubagus.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/nederland-netherlands-holland\">Holland (Netherlands)</a>",
+          "<a href=\"mailto:holland@ratubagus.com\">holland@ratubagus.com</a>"
+        ],
+        [
+          "Indonesia",
+          "<a href=\"mailto:ratuashram@yahoo.com\">ratuashram@yahoo.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/ireland\">Ireland</a>",
+          "<a href=\"mailto:ireland@ratubagus.com\">ireland@ratubagus.com</a>"
+        ],
+        [
+          "Italy",
+          "<a href=\"mailto:italy@ratubagus.com\">italy@ratubagus.com</a>"
+        ],
+        [
+          "New Zealand",
+          "<a href=\"mailto:newzealand@ratubagus.com\">newzealand@ratubagus.com</a>"
+        ],
+        [
+          "Russia",
+          "<a href=\"mailto:russia@ratubagus.com\">russia@ratubagus.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/espana\">Spain</a>",
+          "<a href=\"mailto:spain@ratubagus.com\">spain@ratubagus.com</a>"
+        ],
+        [
+          "Switzerland",
+          "<a href=\"mailto:switzerland@ratubagus.com\">switzerland@ratubagus.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/uk\">UK</a>",
+          "<a href=\"mailto:uk@ratubagus.com\">uk@ratubagus.com</a>"
+        ],
+        [
+          "<a href=\"/shaking-near-you/usa\">USA</a>",
+          "<a href=\"mailto:usa@ratubagus.com\">usa@ratubagus.com</a>"
+        ]
+      ]
+    }
+  ]
+}

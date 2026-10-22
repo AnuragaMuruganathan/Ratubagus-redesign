@@ -1,0 +1,99 @@
+{
+  "slug": "summer-retreat-seaford",
+  "category": "retreats",
+  "featured": false,
+  "title": "Summer retreat, Seaford",
+  "subtitle": "26-29 July 2027",
+  "date": "2025-07-26T12:01:16",
+  "excerpt": "Here’s a great deal of enthusiasm for an extra opportunity for us all to gather and shake together as a community this summer.",
+  "image": "/media/2025/07/Seaford.jpg",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "<strong>Welcome to the UK Summer retreat 26 – 29 July 2027</strong>"
+    },
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Start",
+          "Monday 26 July with a shaking session at 4 pm"
+        ],
+        [
+          "End",
+          "Thursday 29 July after the last shake (11:30-12:30), clean-up &amp; leave."
+        ],
+        [
+          "Schedule",
+          "7am | 11:30am | 4:30pm | 8pm Meditation"
+        ],
+        [
+          "Contact",
+          "Phone: +44 7396 961303<br>email: <a href=\"mailto:ratubagusretreats.uk@gmail.com\">ratubagusretreats.uk@gmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "En-suite £215 / €250<br>Non-en-suite £200 / €235<br> Camping £100 / €115"
+        ],
+        [
+          "Location",
+          "Florence House, Southdown Road, Seaford, East Sussex, BN25 4JS"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The Venue"
+    },
+    {
+      "type": "text",
+      "html": "Florence House, a 19th century Manor House with stunning views of the sea and across Seaford Head, set in 6 acres of rolling, verdant grounds. The beach is just a 5 minute walk away, and there are easy public transport links to Gatwick Airport and London. It is only 15 minutes from the Newhaven Ferry Terminal with regular ferries to and from Dieppe."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Food"
+    },
+    {
+      "type": "text",
+      "html": "We are catering for ourselves as a community, so we need breakfast volunteers and chef leaders to plan a meal and send us a list of ingredients. What will you be cooking? Let the Catering Co-ordinator know by emailing: ratubagusretreats.uk@gmail.com and please include ‘Meal Planning’ in your email’s subject line."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Booking"
+    },
+    {
+      "type": "text",
+      "html": "Payment on booking. Please transfer to the appropriate account below and reference with your name."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Bank Details:"
+    },
+    {
+      "type": "text",
+      "html": "<strong>£ Account:</strong> Name: Ratu Bagus International | Account No: 65504855 | Sort code: 08-92-99<br><strong>€ Account:</strong> Name: Ratu Bagus International | Bank Address: Metro Bank PLC, One Southampton Row, London, WC1B 5HA | Account No: 26427371 | IBAN: GB55MYMB23058026427371 | BIC MYMBGB2LXXX"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transport"
+    },
+    {
+      "type": "text",
+      "html": "<strong>By train</strong><br>1 hr from Gatwick Airport<br>2 hours from London<br>Seaford Train Station is only a 5 minute drive away from Florence House – lifts from the station are available on request."
+    },
+    {
+      "type": "text",
+      "html": "<strong>By car</strong><br>2 hr 30 min drive from London; and<br>15 min drive from the Newhaven Ferry Terminal."
+    },
+    {
+      "type": "text",
+      "html": "Check your distance to Florence House, Southdown Road, Seaford, East Sussex, BN25 4JS"
+    }
+  ]
+}

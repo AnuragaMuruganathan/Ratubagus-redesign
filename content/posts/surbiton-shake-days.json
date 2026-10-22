@@ -1,0 +1,97 @@
+{
+  "slug": "surbiton-shake-days",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Surbiton Shake days",
+  "subtitle": "UK",
+  "date": "2025-06-30T10:27:49",
+  "excerpt": "Welcome to the Surbiton Saturdays",
+  "image": "/media/2025/06/Surbiton.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Dates in 2026",
+          "Saturday 24 October"
+        ],
+        [
+          "Contact",
+          "Abi Knight"
+        ],
+        [
+          "Phone",
+          "+44 7748058963"
+        ],
+        [
+          "Email",
+          "<a href=\"mailto:abiknight021@gmail.com\">abiknight021@gmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "£20"
+        ],
+        [
+          "Location",
+          "St Mark’s Church Hall, Church Hill Road, Surbiton, KT6 4LS"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<strong>Welcome to the Surbiton Saturdays</strong>"
+    },
+    {
+      "type": "text",
+      "html": "A time to connect with the community, shake and share together and make things happen!"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Program"
+    },
+    {
+      "type": "text",
+      "html": "<strong>2 shakes</strong>."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Start:</strong> 10.45 am<br><strong>End:</strong> 4 pm"
+    },
+    {
+      "type": "text",
+      "html": "First shake at 11am<br>Lunch at 1 pm<br>Second shake at 2pm"
+    },
+    {
+      "type": "text",
+      "html": "<em>Please bring light lunch to share.</em>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Extra"
+    },
+    {
+      "type": "text",
+      "html": "Afternoon tea and cake afterwards at Spirit House, 124 Maple Road, Surbiton, Surrey KT6 4AU"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "St Mark’s Church Hall,<br>Church Hill Road,<br>Surbiton,<br>KT6 4LS"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Nearest station:<br></strong>Surbiton, 5 minutes walk to the hall"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Overseas visitors:<br></strong>Contact Abi for overnight stay."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "contact",
+  "title": "Contact Us",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Contact Us"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/07/Contact.jpg",
+      "alt": "Contact",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "type": "text",
+      "html": "<strong>For booking your stay at the Ashram or information about the Ashram, please visit:</strong>"
+    },
+    {
+      "type": "button",
+      "href": "/the-ashram/ashram-contact-details",
+      "label": "The Ashram"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Need to communicate with us about the practice or website?</strong>"
+    },
+    {
+      "type": "text",
+      "html": "You are welcome to send us your <strong>questions about the practice and/or the website</strong>: <a href=\"mailto:website@ratubagus.com\">website@ratubagus.com</a>. We will be happy to answer them. We always welcome feedback and comments to improve our website. Thank you for taking the time to let us know."
+    },
+    {
+      "type": "text",
+      "html": "You can email <a href=\"mailto:website@ratubagus.com\">website@ratubagus.com</a> or use the form below."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Send an enquiry"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "autumn-retreat-moergestel",
+  "category": "retreats",
+  "featured": false,
+  "title": "Autumn retreat Moergestel",
+  "subtitle": "16-19 September 2027",
+  "date": "2025-09-16T13:14:42",
+  "excerpt": "Get your energy raised in this autumn retreat! Enjoy, shake and share",
+  "image": "/media/2025/06/Morgestel.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Start",
+          "Thursday 16 September after 4 pm with a shaking session at 6 pm"
+        ],
+        [
+          "End",
+          "Sunday 19 September after lunch."
+        ],
+        [
+          "Contact",
+          "<a href=\"mailto:ratubagusnederland@gmail.com\">ratubagusnederland@gmail.com</a>"
+        ],
+        [
+          "Phone",
+          "+ 31 6 831 551 58"
+        ],
+        [
+          "Contribution",
+          "€295"
+        ],
+        [
+          "Meals",
+          "Beukenhaeghe, Oirschotseweg 73, 5066 CH Moergestel, Netherlands"
+        ],
+        [
+          "Location",
+          "Vegetarian meals are provided."
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "Beukenhaeghe used to be a farm and is rebuilt into a beautiful group accommodation. There are three buildings. We will shake in a newly created space in a barn."
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/06/Morgestel-location.jpg",
+      "alt": "",
+      "width": 900,
+      "height": 637
+    },
+    {
+      "type": "text",
+      "html": "De Hoeve has 9 studios, each with a shower and a toilet. Each studio has several sleeping spaces."
+    },
+    {
+      "type": "text",
+      "html": "Het Voorhuys has some more rooms we may be able to use."
+    },
+    {
+      "type": "text",
+      "html": "There are beautiful walks possible in the countryside. The village Moergestel is about 2 km away."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Booking"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Please check availability of a place before you book your travel ticket!</strong>"
+    },
+    {
+      "type": "text",
+      "html": "The price for the retreat is <strong>€ 295</strong>. Book as soon as you can by transferring €295 to the following account: NL19INGB0006802288, BIC: INGBNL2A, account holder: Stichting Ratu Bagus Nederland, Diemen, Netherlands. <strong>Ref. “September retreat”</strong>."
+    },
+    {
+      "type": "text",
+      "html": "Confirm your booking at the same time by email to <a href=\"mailto:ratubagusnederland@gmail.com\">ratubagusnederland@gmail.com</a>, with your full name and phone number. If applicable, you can request to share the room with someone of your choice. When your booking is received, a confirmation will be send with further information."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Travel directions"
+    },
+    {
+      "type": "text",
+      "html": "The address is: Oirschotseweg 73, 5066 CH Moergestel, Netherlands."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "By public transport"
+    },
+    {
+      "type": "text",
+      "html": "Take a train to NS-station Tilburg or Best, then bus 141. Get off at stop Heikant. From there it is a 2 min walk."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "By air"
+    },
+    {
+      "type": "text",
+      "html": "Eindhoven Airport has an easy connection to our venue. Take bus 20 to Best railway station – then bus 141. Get off at stop Heikant. From there it is a 2 min walk."
+    },
+    {
+      "type": "text",
+      "html": "The closest international airports are Amsterdam Schiphol and Brussels. From any of these airports you follow the directions given under public transport."
+    }
+  ]
+}

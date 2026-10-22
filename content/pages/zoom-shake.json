@@ -1,0 +1,76 @@
+{
+  "slug": "zoom-shake",
+  "title": "OSRB Global Zoom shake",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "OSRB Global Zoom shake"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Here you can find the zoom videos for the session."
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "1. Ratu sings Gayatri during first bells"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "id": "540689422"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "2. Ratu sings Gayatri during first and second bells"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "id": "540839338"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "3. No Gayatri singing"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "id": "540847981"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "4. No Gayatri and no Om Shakti singing"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "id": "652501604"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "5. Guru Brahma, Trisandya, Ratu sings Gayatri during first and second bells."
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "id": "865320382"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "6. Suastika, Om Shakti, Bhajans"
+    },
+    {
+      "type": "video",
+      "provider": "vimeo",
+      "id": "864565780"
+    }
+  ]
+}

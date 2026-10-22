@@ -1,0 +1,98 @@
+{
+  "slug": "new-years-retreat-eastington",
+  "category": "retreats",
+  "featured": false,
+  "title": "New Year’s Retreat Eastington",
+  "subtitle": "29 December - 1 January",
+  "date": "2024-12-29T15:46:20",
+  "excerpt": "Welcome to the UK New Year Shaking Retreat 29 December to 1 January",
+  "image": "/media/2025/07/Eastington.jpg",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "Welcome to the UK New Year Shaking Retreat 29 December to 1 January"
+    },
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Start",
+          "Tuesday 29 December with a shaking session at 4 pm"
+        ],
+        [
+          "End",
+          "Friday 1 January after the last shake (11:30-12:30), clean-up &amp; leave"
+        ],
+        [
+          "Schedule",
+          "7am | 11:30am | 4:30pm | 8pm Meditation"
+        ],
+        [
+          "Contact",
+          "Phone: +44 7396 961303; <br>Email: <a href=\"mailto:ratubagusretreats.uk@gmail.com\">ratubagusretreats.uk@gmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "£230/€275"
+        ],
+        [
+          "Location",
+          "Eastington Park, Gloucestershire, GL10 3RY"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Food"
+    },
+    {
+      "type": "text",
+      "html": "We are catering for ourselves as a community &amp; we need breakfast volunteers and chef leaders to plan a meal and send us a list of ingredients, so we can have them delivered to the venue. Thank you!"
+    },
+    {
+      "type": "text",
+      "html": "We also need a volunteer to step forward and join our organising team as Catering Co-ordinator, who will help the chef leaders and meal planners to source and create their delicious delights!"
+    },
+    {
+      "type": "text",
+      "html": "If you would like to offer a meal plan, or if you can help out our team as Catering Co-ordinator, email us at: <a href=\"mailto:ratubagusretreats.uk@gmail.com\">ratubagusretreats.uk@gmail.com</a><br>and please include “Meal Planning” in your email’s subject line"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "The Venue"
+    },
+    {
+      "type": "text",
+      "html": "Beautiful 18th century Eastington Manor and Gardens in the Heart of the Cotswolds.<br>Website: Eastingtonpark.co.uk"
+    },
+    {
+      "type": "text",
+      "html": "Rooms: 32 lovely rooms with en-suites. Two double rooms are suitable for limited mobility. One single room."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transport"
+    },
+    {
+      "type": "text",
+      "html": "Nearest train station: Stonehouse station.<br>Nearest airport: Bristol<br>5 minutes from Junction 13 off the M5"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Booking"
+    },
+    {
+      "type": "text",
+      "html": "Payment on booking. <br>Please transfer £230/€275 to the appropriate account below and reference with your name."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Bank Details:</strong><br><strong>£ Account:</strong> Name: Ratu Bagus International | Account No: 65504855 | Sort code: 08-92-99<br><strong>€ Account:</strong> Name: Ratu Bagus International | Bank Address: Metro Bank PLC, One Southampton Row, London, WC1B 5HA | Account No: 26427371 | IBAN: GB55MYMB23058026427371 | BIC MYMBGB2LXXX"
+    }
+  ]
+}

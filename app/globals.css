@@ -1,26 +1,297 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-saffron: #f74b13;
+  --color-ember: #ce4310;
+  /* Small accent text and button hover: clears 4.5:1 on cream, sand and white */
+  --color-kiln: #a8360c;
+  --color-amber: #f39200;
+  --color-gold: #f1c214;
+  --color-sun: #fbeb42;
+  --color-dragon: #da191b;
+  --color-ink: #1e1612;
+  --color-body: #4a403a;
+  --color-muted: #7a6c63;
+  --color-cream: #fbf6ee;
+  --color-sand: #f3eadb;
+  --color-line: #e8dccb;
+
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-script: var(--font-oleo), cursive;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-marquee: marquee 48s linear infinite;
+  --animate-kenburns: kenburns 14s ease-out both;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes kenburns {
+  from {
+    transform: scale(1.12);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background: var(--color-cream);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-ink);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--color-saffron);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-saffron);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  img {
+    user-select: none;
+  }
+}
+
+@layer components {
+  /* Every page hero fills exactly one screen; content is centred inside it */
+  .hero-fit {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  /* Container with a fixed 16px gutter on phones */
+  .shell {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-inline: clamp(1rem, 4vw, 3rem);
+  }
+
+  /* One owner of vertical rhythm — never stack two of these paddings */
+  .section {
+    padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  /* The footer opens with its own card, so the last section needs less tail */
+  main > .section:last-child {
+    padding-bottom: clamp(2.5rem, 4vw, 3.5rem);
+  }
+
+  .display {
+    font-size: clamp(2.6rem, 6.2vw, 6rem);
+    font-weight: 300;
+    letter-spacing: -0.035em;
+    line-height: 0.98;
+  }
+
+  .h-section {
+    font-size: clamp(2rem, 4.2vw, 3.75rem);
+    font-weight: 300;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+  }
+
+  .h-section b,
+  .display b {
+    font-weight: 700;
+  }
+
+  .tracked {
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  /* Balinese temple-gate arch */
+  .arch {
+    border-radius: 999px 999px 1.25rem 1.25rem;
+  }
+
+  /* Logo + emblem render the white brand PNG as a mask so any colour works */
+  .brand-mask {
+    -webkit-mask: url("/media/2025/04/Ratu-Bagus-logo.png") left center / contain no-repeat;
+    mask: url("/media/2025/04/Ratu-Bagus-logo.png") left center / contain no-repeat;
+    background: currentColor;
+  }
+
+  .emblem-mask {
+    -webkit-mask: url("/media/2025/04/Ratu-Bagus-logo.png") left center / auto 100% no-repeat;
+    mask: url("/media/2025/04/Ratu-Bagus-logo.png") left center / auto 100% no-repeat;
+    background: currentColor;
+    aspect-ratio: 1;
+  }
+
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.08;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  /* Long-form content from the original site */
+  .prose-rb {
+    color: var(--color-body);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+  }
+  .prose-rb > * + * {
+    margin-top: 1.1em;
+  }
+  .prose-rb h2 {
+    font-size: clamp(1.6rem, 2.6vw, 2.25rem);
+    font-weight: 600;
+    margin-top: 2.2em;
+  }
+  .prose-rb h3 {
+    font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+    font-weight: 600;
+    margin-top: 1.9em;
+  }
+  .prose-rb h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--color-kiln);
+    margin-top: 1.7em;
+  }
+  .prose-rb > :first-child {
+    margin-top: 0;
+  }
+  /* Plain content links only — Button and other styled links keep their own look */
+  .prose-rb a:not([class]) {
+    color: var(--color-kiln);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color 0.2s;
+  }
+  .prose-rb a:not([class]):hover {
+    color: var(--color-ember);
+  }
+  .prose-rb strong {
+    color: var(--color-ink);
+    font-weight: 600;
+  }
+  .prose-rb ul,
+  .prose-rb ol {
+    display: grid;
+    gap: 0.5rem;
+  }
+  .prose-rb ul:not(.not-prose) > li {
+    position: relative;
+    padding-left: 1.5rem;
+  }
+  .prose-rb ul:not(.not-prose) > li::before {
+    content: "";
+    position: absolute;
+    left: 0.15rem;
+    top: 0.72em;
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 999px;
+    background: var(--color-saffron);
+  }
+  .prose-rb ol {
+    counter-reset: rb;
+  }
+  .prose-rb ol > li {
+    counter-increment: rb;
+    position: relative;
+    padding-left: 2rem;
+  }
+  .prose-rb ol > li::before {
+    content: counter(rb, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    color: var(--color-saffron);
+    font-weight: 700;
+    font-size: 0.85em;
+    top: 0.12em;
+  }
+}
+
+/* Scroll reveals (components/reveal.tsx). The hidden start state needs html.js, which the
+   layout sets before paint, so without JavaScript every section is simply visible. */
+html.js [data-reveal]:not([data-shown]) {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-y, 28px), 0);
+}
+[data-reveal] {
+  transition:
+    opacity 0.9s var(--ease-out-expo) var(--reveal-delay, 0s),
+    transform 0.9s var(--ease-out-expo) var(--reveal-delay, 0s);
+}
+.rise-word {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 0.12em;
+  vertical-align: bottom;
+}
+.rise-word > span {
+  display: inline-block;
+  transition: transform 1s var(--ease-out-expo) calc(var(--rise-i, 0) * 60ms);
+}
+html.js [data-rise]:not([data-shown]) .rise-word > span {
+  transform: translateY(105%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-reveal]:not([data-shown]),
+  html.js [data-rise]:not([data-shown]) .rise-word > span {
+    opacity: 1;
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }

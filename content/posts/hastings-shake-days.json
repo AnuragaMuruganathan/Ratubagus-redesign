@@ -1,0 +1,72 @@
+{
+  "slug": "hastings-shake-days",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Hastings shake days",
+  "subtitle": "UK",
+  "date": "2025-06-30T13:43:24",
+  "excerpt": "Welcome to Hastings Shake days, a great opportunity to strengthen your connection to Ratu and his community.",
+  "image": "/media/2025/06/Hastings-1.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Dates in 2026",
+          "Saturday 2 May, 29 August"
+        ],
+        [
+          "Contact",
+          "Sarah Cox"
+        ],
+        [
+          "Phone",
+          "+44 7575 511680"
+        ],
+        [
+          "Email",
+          "<a href=\"mailto:sarah.coxie@pm.me\">sarah.coxie@pm.me</a>"
+        ],
+        [
+          "Contribution",
+          "£20"
+        ],
+        [
+          "Location",
+          "St Johns church hall, Brittany Road, St Leonard's on Sea, TN38 ODR"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<strong>Welcome to Hastings Shake days, a great opportunity to strengthen your connection to Ratu and his community.</strong>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Program"
+    },
+    {
+      "type": "text",
+      "html": "10am-5pm"
+    },
+    {
+      "type": "text",
+      "html": "<em>Bring shared lunch</em>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>You can extend your Shake Intensive with the Friday night shake at 19.00 and/or the Sunday morning shake at 10.00.</strong>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "St Johns church hall, <br>Brittany Road, <br>St Leonard’s on Sea, <br>TN38 ODR"
+    }
+  ]
+}

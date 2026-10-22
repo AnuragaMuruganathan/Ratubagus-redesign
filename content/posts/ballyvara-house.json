@@ -1,0 +1,98 @@
+{
+  "slug": "ballyvara-house",
+  "category": "retreats",
+  "featured": false,
+  "title": "Retreat in Ballyvara House, Doolin, Ireland",
+  "subtitle": "27-30 November",
+  "date": "2024-11-28T22:58:16",
+  "excerpt": "Join us in beautiful Doolin, Co. Clare, for a special weekend of shaking together to celebrate Ratu’s birthday",
+  "image": "/media/2026/09/Ballyvara-House-Doolin-Village.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Start",
+          "Friday 27 November after 4 pm with a shaking session at 6 pm"
+        ],
+        [
+          "End",
+          "Monday 30 November by 11am (1 morning session)"
+        ],
+        [
+          "Contact",
+          "<a href=\"mailto:cbmayo@gmail.com\">cbmayo@gmail.com</a>"
+        ],
+        [
+          "Phone",
+          "+353 87 640 7568"
+        ],
+        [
+          "Contribution",
+          "2 nights: €180 3 nights: €230"
+        ],
+        [
+          "Location",
+          "Ballyvara House, Doolin, Co. Clare, Ireland"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "Ballyvara House is located near the village of Doolin on the west coast of Ireland, close to the spectacular Cliffs of Moher.<br>View Ballyvara House: <a href=\"https://doolinvillagelodges.com/about/lodges/ballyvara-house/\">https://doolinvillagelodges.com/about/lodges/ballyvara-house/</a>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Accommodation"
+    },
+    {
+      "type": "text",
+      "html": "Accommodation is <strong>shared</strong>, with most bedrooms sleeping 2–4 people. <br>All bedrooms are <strong>en-suite</strong>. <br>Room allocation will depend on availability and the number of people attending."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Booking"
+    },
+    {
+      "type": "text",
+      "html": "The contribution includes accommodation, meals and shaking sessions.<br><strong>2 nights:</strong> €180<br><strong>3 nights:</strong> €230"
+    },
+    {
+      "type": "text",
+      "html": "For bookings, accommodation queries or further information, please contact <strong>Claire</strong>:<br><strong>email </strong><a href=\"mailto:cbmayo@gmail.com\">cbmayo@gmail.com</a><br><strong>Phone</strong> +353 87 640 7568"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Travel directions"
+    },
+    {
+      "type": "text",
+      "html": "Address: <strong>Ballyvara House</strong><br>Doolin, Co. Clare, Ireland<br><strong>Eircode: V95 K440</strong>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Shannon Airport</strong><br>Approx. 1 hour by car<br>Approx. 2.5 hours by public transport"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Ireland West Airport Knock</strong><br>Approx. 2 hours by car<br>Approx. 4 hours by public transport"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Dublin Airport</strong><br>Approx. 3 hours by car<br>Approx. 5 hours by public transport"
+    },
+    {
+      "type": "text",
+      "html": "Shakers traveling from within Ireland may be able to offer lifts to international visitors where possible. However, lifts cannot be guaranteed, so please be prepared to use public transport if necessary."
+    }
+  ]
+}

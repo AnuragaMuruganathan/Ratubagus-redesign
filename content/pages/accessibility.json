@@ -1,0 +1,332 @@
+{
+  "slug": "accessibility",
+  "title": "Accessibility",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Accessibility"
+    },
+    {
+      "type": "text",
+      "html": "We are committed to providing a website that is accessible to the widest possible audience, regardless of technology or ability."
+    },
+    {
+      "type": "text",
+      "html": "We are actively working to increase the accessibility and usability of our website and in doing so adhere to many of the available standards and guidelines."
+    },
+    {
+      "type": "text",
+      "html": "This website endeavours to conform to level Double-A of the World Wide Web Consortium W3C <a href=\"http://www.w3.org/TR/WCAG20/\">Web Content Accessibility Guidelines 2.0</a>."
+    },
+    {
+      "type": "text",
+      "html": "These guidelines explain how to make web content more accessible for people with disabilities. Conformance with these guidelines will help make the web more user friendly for all people."
+    },
+    {
+      "type": "text",
+      "html": "This site has been built using code compliant with W3C standards for HTML and CSS. The site displays correctly in current browsers and using standards compliant HTML/CSS code means any future browsers will also display it correctly."
+    },
+    {
+      "type": "text",
+      "html": "Whilst we strive to adhere to the accepted guidelines and standards for accessibility and usability, it is not always possible to do so in all areas of the website."
+    },
+    {
+      "type": "text",
+      "html": "We are continually seeking out solutions that will bring all areas of the site up to the same level of overall web accessibility. In the meantime should you experience any difficulty in accessing our website, please don’t hesitate to <a href=\"/contact\">contact us</a>."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Where possible use an up-to-date browser"
+    },
+    {
+      "type": "text",
+      "html": "By using an up-to-date browser (the program you use to access the internet) you will have access to a much richer set of options to aid you as you navigate your way around this site."
+    },
+    {
+      "type": "text",
+      "html": "The standard browsers we would recommend are below with links to install each of them:"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/07/Firefox.jpg",
+      "alt": "",
+      "width": 100,
+      "height": 95
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://www.firefox.com/\">Firefox</a>"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/07/Chrome.jpg",
+      "alt": "",
+      "width": 100,
+      "height": 97
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://www.google.com/chrome/\">Chrome</a>"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/07/Safari.jpg",
+      "alt": "",
+      "width": 100,
+      "height": 111
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://www.apple.com/safari/\">Safari</a>"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/07/IE.jpg",
+      "alt": "",
+      "width": 100,
+      "height": 98
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.microsoft.com/en-gb/windows/internet-explorer-downloads-d49e1f0d-571c-9a7b-d97e-be248806ca70\">Internet Explorer</a>"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/07/Edge.jpg",
+      "alt": "",
+      "width": 100,
+      "height": 106
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://www.microsoft.com/en-us/edge\">Edge</a>"
+    },
+    {
+      "type": "text",
+      "html": "Once installed, each will bring its own selection of accessibility options and may allow further options via the use of plug-ins. For more details see the Accessibility page for each one:"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "<a href=\"https://support.mozilla.org/en-US/kb/accessibility-features-firefox-make-firefox-and-we?esab=a&amp;s=accessibility&amp;r=0&amp;as=s\">Firefox</a>",
+        "<a href=\"https://www.google.co.uk/accessibility/products-features.html\">Chrome</a>",
+        "<a href=\"https://www.apple.com/uk/accessibility/mac/\">Safari (Mac only)</a>",
+        "<a href=\"http://windows.microsoft.com/en-gb/internet-explorer/ie-accessibilty-options\">Internet Explorer</a>",
+        "<a href=\"https://docs.microsoft.com/en-us/microsoft-edge/accessibility\">Edge</a>"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Options in our site"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Keyboard Short Cuts / Access Keys</strong>"
+    },
+    {
+      "type": "text",
+      "html": "Different browsers use different keystrokes to activate access key shortcuts, as shown below:"
+    },
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "",
+          "<strong>Browser</strong>",
+          "<strong>Page</strong>",
+          "<strong>Shortcut</strong>"
+        ],
+        [
+          "Windows",
+          "Firefox or Chrome",
+          "Home",
+          "Shift + Alt + 1"
+        ],
+        [
+          "Skip navigation menu",
+          "Shift + Alt + 2"
+        ],
+        [
+          "Internet Explorer or Edge",
+          "Home",
+          "Alt + 1"
+        ],
+        [
+          "Skip navigation menu",
+          "Alt + 2"
+        ],
+        [
+          "NOTE: For Internet Explorer you will need to press Enter after using the shortcut"
+        ],
+        [
+          "Safari",
+          "Home",
+          "Ctrl + Alt + 1"
+        ],
+        [
+          "Skip navigation menu",
+          "Ctrl + Alt + 2"
+        ],
+        [
+          "MacOS",
+          "Safari",
+          "Home",
+          "Command + Alt + 1"
+        ],
+        [
+          "Skip navigation menu",
+          "Command + Alt + 2"
+        ],
+        [
+          "Firefox or Chrome",
+          "Home",
+          "Command + Shift + 1"
+        ],
+        [
+          "Skip navigation menu",
+          "Command + Shift + 2"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Options in your browser"
+    },
+    {
+      "type": "text",
+      "html": "Most modern browsers all share the most common accessibility tools, here is a list of useful features:"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Incremental Search</strong><br>Incremental search allows you to progressively search a web page for a particular word or phrase on a page. To enable this on your browser, press and hold Ctrl/Command and then tap F. This will open a box to type your search into. As you type, the matches will be highlighted on the page for you."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Spatial Navigation</strong><br>Hitting tab will jump you to each of the items you can interact with on any page. Holding the SHIFT key and then pressing tab will take you to the previous item."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Caret Navigation (Internet Explorer and Firefox only)<br></strong>Instead of using a mouse to select text and move around within a webpage, you can use standard navigation keys on your keyboard: Home, End, Page Up, Page Down &amp; the arrow keys. This feature is named after the caret, or cursor, that appears when you edit a document."
+    },
+    {
+      "type": "text",
+      "html": "To turn this feature on, press the F7 key at the top of your keyboard and choose whether to enable the caret on the tab you are viewing or all your tabs."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Space bar<br></strong>Pressing the space bar on a web page will move the page you are viewing down to the next visible part of the page."
+    },
+    {
+      "type": "text",
+      "html": "<strong>Text fonts</strong><br>Depending on your browser, you can override all fonts on the site to one that is easier for you to read. Options can be found in your browser’s settings/preferences."
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.mozilla.org/en-US/kb/change-fonts-and-colors-websites-use#w_changing-font\">Change Font in Firefox</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.google.com/chrome/answer/95416?hl=en-GB\"></a><a href=\"https://support.google.com/chrome/answer/96810?hl=en\">Change Font in Chrome</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://www.cnet.com/uk/news/zooming-options-for-safari-in-os-x/\"></a><a href=\"https://support.apple.com/en-gb/HT207209\">Change Font in Safari</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.microsoft.com/en-us/help/11542/windows-use-magnifier\"></a><a href=\"https://support.microsoft.com/en-us/help/17456/windows-internet-explorer-ease-of-access-options\">Change Font in Internet Explorer</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.microsoft.com/en-us/help/4028023/windows-change-font-style-and-size-for-reading-view-in-microsoft-edge\">Change Font in Edge</a>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Enlarge your view</strong><br>You can activate the browser zoom via these keyboard shortcuts"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.mozilla.org/en-US/kb/font-size-and-zoom-increase-size-of-web-pages\">Zoom in Firefox</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.google.com/chrome/answer/95416?hl=en-GB\"></a><a href=\"https://support.google.com/chrome/answer/96810?hl=en\">Zoom in Chrome</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.apple.com/en-gb/HT207209\">Zoom in Safari</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.microsoft.com/en-us/help/11542/windows-use-magnifier\"></a><a href=\"https://support.microsoft.com/en-us/help/17456/windows-internet-explorer-ease-of-access-options\">Zoom in Internet Explorer</a>"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"https://support.microsoft.com/en-us/help/4028023/windows-change-font-style-and-size-for-reading-view-in-microsoft-edge\"></a><a href=\"https://support.microsoft.com/en-us/help/4000734/windows-10-microsoft-edge-ease-of-access\">Zoom in Edge</a>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Options on your computer"
+    },
+    {
+      "type": "text",
+      "html": "<strong>To zoom your entire computer screen</strong>"
+    },
+    {
+      "type": "text",
+      "html": "Apple Mac and Windows operating system both contain options to enlarge your view of your screen:<br><a href=\"http://windows.microsoft.com/en-gb/windows/make-screen-items-bigger-magnifier\">Windows</a><br><a href=\"https://www.apple.com/uk/accessibility/osx/#vision\">Apple OS X</a>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Make your computer read the site aloud</strong>"
+    },
+    {
+      "type": "text",
+      "html": "This website has been built with screen readers in mind. Menus, pictures and inputs will have the correct tags and mark up to compliment your chosen screen reader."
+    },
+    {
+      "type": "text",
+      "html": "We have tested with following tools:"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"http://www.nvaccess.org/about/nvda-features/\"></a><br>NVDA (NonVisual Desktop Access) is a free screen reader for computers running on the Windows operating system.<br>The latest version can be downloaded for FREE <a href=\"http://www.nvaccess.org/download/\">here</a> (on this page you may be asked for a voluntary donation, if you do not wish to donate, click “skip donation this time”)"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"http://wave.webaim.org/\"></a><br>WAVE is developed and made available as a free community service by WebAIM. Originally launched in 2001, WAVE has been used to evaluate the accessibility of millions of web pages. Read more here"
+    },
+    {
+      "type": "text",
+      "html": "<a href=\"http://windows.microsoft.com/en-gb/windows/hear-text-read-aloud-narrator\"></a><br>Microsoft Windows Narrator is available in most versions of Microsoft Windows operating systems and reads text on the screen aloud and describes events like error messages so you can use your PC without a display. To find out more and how to enable it on your version, please click <a href=\"http://windows.microsoft.com/en-gb/windows/hear-text-read-aloud-narrator\">here</a>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Control your computer with your voice</strong>"
+    },
+    {
+      "type": "text",
+      "html": "Apple Mac and Windows operating systems both provide ways to control your computer with voice recognition:<br><a href=\"https://support.microsoft.com/en-gb/help/17208/windows-10-use-speech-recognition\">Windows</a><br><a href=\"https://support.apple.com/en-gb/HT203085\">Apple OS X</a>"
+    },
+    {
+      "type": "text",
+      "html": "Third party voice recognition software is available too."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "In summary"
+    },
+    {
+      "type": "text",
+      "html": "We are committed to providing you access to our most valuable resources. If you do spot anything which doesn’t look quite right or have any suggestions for how we might improve our services, then <a href=\"/contact\">please let us know.</a>"
+    }
+  ]
+}

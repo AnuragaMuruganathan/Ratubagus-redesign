@@ -1,0 +1,76 @@
+{
+  "slug": "taplow-shake-day",
+  "category": "shake-days",
+  "featured": false,
+  "title": "Taplow Shake day",
+  "subtitle": "UK",
+  "date": "2025-06-30T13:38:46",
+  "excerpt": "Taplow & Hitcham W.I. Hall",
+  "image": "/media/2025/06/Taplow.jpg",
+  "blocks": [
+    {
+      "type": "table",
+      "head": false,
+      "rows": [
+        [
+          "Dates in 2026",
+          "Saturday 28 March <br> Saturday 30 May <br> Saturday 26 September"
+        ],
+        [
+          "Contact",
+          "Kauser"
+        ],
+        [
+          "Phone",
+          "+44 7947039880"
+        ],
+        [
+          "Email",
+          "<a href=\"mailto:kochohan@gmail.com\">kochohan@gmail.com</a>"
+        ],
+        [
+          "Contribution",
+          "£20"
+        ],
+        [
+          "Location",
+          "Taplow &amp; Hitcham W.I. Hall, Institute Road, Taplow, Buckinghamshire, SL6 0NS"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "html": "<strong>Welcome to the Taplow Shake days</strong>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Program"
+    },
+    {
+      "type": "text",
+      "html": "<strong>2 shakes.</strong>"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Start:</strong> 11.00<br><strong>End:</strong> 17.00"
+    },
+    {
+      "type": "text",
+      "html": "<em>Bring shared lunch</em>"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Location"
+    },
+    {
+      "type": "text",
+      "html": "Taplow &amp; Hitcham W.I. Hall,<br>Institute Road, Taplow, Buckinghamshire, SL6 0NS"
+    },
+    {
+      "type": "text",
+      "html": "<strong>Nearest station:</strong><br>Taplow, 5 minutes walk to the hall"
+    }
+  ]
+}

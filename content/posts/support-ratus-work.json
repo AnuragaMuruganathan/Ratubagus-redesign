@@ -1,0 +1,52 @@
+{
+  "slug": "support-ratus-work",
+  "category": "ratu-bagus",
+  "featured": false,
+  "title": "Support Ratu’s Work",
+  "subtitle": "",
+  "date": "2025-07-01T13:08:40",
+  "excerpt": "Every support for Ratu’s work is welcome.",
+  "image": "/media/2025/07/Lotus-2.jpg",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Donations"
+    },
+    {
+      "type": "text",
+      "html": "If you feel to support the ashram and Ratu’s work, you are welcome to use the accounts below to send your donation."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "YAYASAN RATU BAGUS TELAGA MAS"
+    },
+    {
+      "type": "text",
+      "html": "Bank name: Bank Central Asia (BCA), Klungkung Branch, Bali<br>Account number: 3958336677<br>Beneficiary name: Yayasan Ratu Bagus Telaga Mas<br>SWIFT Code/BIC CENAIDJA<br><br><em>Home address:</em> <br>Ratu Bagus Ashram<br>Desa Muncan Kecamatan Selat <br>Karangasem <br>Bali 80862 <br>Indonesia"
+    },
+    {
+      "type": "text",
+      "html": "email: yayasan@ratubagus.com"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "STERLING BANK ACCOUNT"
+    },
+    {
+      "type": "text",
+      "html": "Co Op Bank<br>Account name, (trading as):<br>Om Swastiastu Ratu Bagus<br>Account no: 65504855<br>Sort code: 08-92-99"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "EURO BANK ACCOUNT"
+    },
+    {
+      "type": "text",
+      "html": "Metro Bank Plc<br>One Southampton Row<br>London, WC1B 5HA<br>Account name:Ratu Bagus International<br>Account no: 26427371<br>IBAN: GB55MYMB23058026427371<br>BIC or Swift code: MYMBGB2LXXX"
+    }
+  ]
+}

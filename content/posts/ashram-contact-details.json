@@ -1,0 +1,71 @@
+{
+  "slug": "ashram-contact-details",
+  "category": "the-ashram",
+  "featured": false,
+  "title": "Ashram Contact Details",
+  "subtitle": "",
+  "date": "2025-06-27T13:42:54",
+  "excerpt": "Find the ashram address, email address and phone numbers here.",
+  "image": "/media/2025/06/Ashram-contact-details.jpg",
+  "blocks": [
+    {
+      "type": "text",
+      "html": "Book your stay by sending an <strong>email</strong> to <strong><a href=\"mailto:ratuashram@yahoo.com\">ratuashram@yahoo.com</a></strong>"
+    },
+    {
+      "type": "text",
+      "html": "Contacts: Ketut and Sukri (whatsapp/phone)"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/06/Ketut.jpg",
+      "alt": "Ketut",
+      "width": 100,
+      "height": 118
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Ketut"
+    },
+    {
+      "type": "text",
+      "html": "+62 (0)8133-729 5947"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/06/Sukri.jpg",
+      "alt": "Ketut",
+      "width": 100,
+      "height": 144
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Sukri"
+    },
+    {
+      "type": "text",
+      "html": "Sukri +62 (0)8133-752 8919"
+    },
+    {
+      "type": "text",
+      "html": "The ashram address is:"
+    },
+    {
+      "type": "text",
+      "html": "Ratu Bagus Ashram<br>Dsn. Muncan,<br>Ds. Muncan Kec. Selat,<br>Karangasem,<br>Bali 80862<br>Indonesia"
+    },
+    {
+      "type": "map",
+      "src": "https://maps.google.com/maps?width=700&height=440&hl=en&q=Ratu%20Bagus%20Ashram%20Dsn.%20Muncan%2C%20Ds.%20Muncan%20Kec.%20Selat%2C%20Karangasem%2C%20Bali%2080862+(Ratu%20Bagus%20Ashram)&ie=UTF8&t=&z=13&iwloc=B&output=embed"
+    },
+    {
+      "type": "image",
+      "src": "/media/2025/06/Contact-image.jpg",
+      "alt": "Food at the ashram",
+      "width": 900,
+      "height": 213
+    }
+  ]
+}
